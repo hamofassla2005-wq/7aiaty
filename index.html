@@ -1,0 +1,2097 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="velvet">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#381229">
+  <meta name="description" content="A little universe made with love for Aya.">
+  <title data-i18n="pageTitle">For Aya, With All My Heart ✦</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="reading-progress-bar" id="readingProgressBar" aria-hidden="true"></div>
+  <section class="splash-screen" id="splashScreen" role="dialog" aria-modal="true" aria-labelledby="splashTitle" lang="ar" dir="rtl">
+    <div class="splash-ambient-aura" aria-hidden="true">
+      <img src="imegs/couple-2.jpg" alt="" class="splash-ambient-img">
+      <div class="splash-ambient-overlay"></div>
+    </div>
+
+    <div class="splash-particles" aria-hidden="true">
+      <span class="sp-1">💖</span>
+      <span class="sp-2">✨</span>
+      <span class="sp-3">🌸</span>
+      <span class="sp-4">✦</span>
+      <span class="sp-5">♡</span>
+    </div>
+
+    <div class="splash-topline" dir="ltr">
+      <span><i></i> <span data-i18n="splashTransmission">AYA · A SPECIAL TRANSMISSION</span></span>
+      <span>HEART SCAN&nbsp; / &nbsp;001</span>
+    </div>
+
+    <div class="splash-card-layout">
+      <div class="splash-portrait-card">
+        <div class="splash-portrait-frame">
+          <img class="splash-image" src="imegs/couple-2.jpg" alt="Aya" fetchpriority="high">
+          <div class="splash-portrait-shine"></div>
+        </div>
+        <div class="splash-portrait-tag">
+          <span>✦ AYA · QUEEN OF HEARTS ✦</span>
+        </div>
+      </div>
+
+      <div class="splash-content">
+        <p class="splash-kicker" data-i18n="splashKicker">رسالة خاصة لقلبك <span>✦</span></p>
+        <h1 id="splashTitle" data-i18n="splashTitle">في كل الصور…<br>إنتِ <em>أجمل صورة.</em></h1>
+        <p class="splash-subtitle" data-i18n="splashSubtitle">كل سنة وإنتِ نور قلبي يا آية <span>♡</span></p>
+        <button class="splash-enter" id="splashEnter" type="button" data-i18n="splashEnter">ادخلي لمفاجأتك <span aria-hidden="true">←</span></button>
+      </div>
+    </div>
+
+    <p class="splash-status" id="splashStatus" data-i18n="splashStatus">جاري تجهيز مفاجأتك</p>
+    <div class="splash-progress" aria-hidden="true"><span></span></div>
+  </section>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="scanline" aria-hidden="true"></div>
+  <div class="stars" id="stars" aria-hidden="true"></div>
+  <div class="ambient-hearts" id="ambientHearts" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="brand" href="#home" aria-label="For Aya home" data-i18n-aria="brandAria"><span class="brand-icon">✦</span> <span data-i18n="brand">a little universe</span> <span class="brand-for" data-i18n="brandFor">for Aya</span></a>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل المظهر" aria-pressed="false" title="تبديل المظهر">
+        <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+        <span class="theme-toggle-label">مخملي</span>
+      </button>
+      <div class="language-switch" role="group" aria-label="Choose language">
+        <button class="language-option" type="button" data-language="en" aria-pressed="true">EN</button>
+        <span aria-hidden="true">|</span>
+        <button class="language-option" type="button" data-language="ar" aria-pressed="false">عربي</button>
+      </div>
+      <button class="sound-toggle" id="soundToggle" type="button" aria-label="تشغيل الموسيقى" aria-pressed="false" title="تشغيل الموسيقى">♫ <span>sound off</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="hero-content reveal">
+        <div class="live-greeting-pill" id="liveGreetingPill" aria-live="polite">✦</div>
+        <p class="eyebrow"><span class="pulse-dot"></span> <span data-i18n="heroEyebrow">A SPECIAL TRANSMISSION · JUST FOR YOU</span></p>
+        <div class="heart-scan" aria-hidden="true">
+          <svg viewBox="0 0 240 190" class="heart-svg">
+            <defs><linearGradient id="heartGlow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#df9eb6"/><stop offset="1" stop-color="#b85275"/></linearGradient></defs>
+            <path class="heart-outline" d="M120 163 C104 147 34 105 34 61 C34 19 86 10 120 48 C154 10 206 19 206 61 C206 105 136 147 120 163Z"/>
+            <path class="heart-inner" d="M120 163 C104 147 34 105 34 61 C34 19 86 10 120 48 C154 10 206 19 206 61 C206 105 136 147 120 163Z"/>
+            <path class="ecg" d="M24 96 H76 L91 78 L108 118 L125 55 L143 105 L157 88 H216"/>
+            <circle class="scan-point" cx="125" cy="55" r="4"/>
+          </svg>
+          <span class="scan-label label-top" data-i18n="scanLabel">HEART / 001</span><span class="scan-label label-bottom" data-i18n="loveDetected">LOVE DETECTED</span>
+        </div>
+        <p class="small-intro" data-i18n="heroIntro">To my favorite person, my beautiful doctor…</p>
+        <h1 data-i18n="heroTitle">Happy Birthday,<br><em>Aya.</em></h1>
+        <p class="hero-sub" data-i18n="heroSub">If love had an image, <span>you'd be my favorite view.</span></p>
+        <p class="arabic hero-ar" data-i18n="heroArabic" lang="ar" dir="rtl">كل سنة وإنتِ أجمل حاجة حصلتلي، يا دكتورة قلبي. ❤️</p>
+        <div class="franco-love-badge">
+          <span class="franco-sparkle">✦</span>
+          <span class="franco-text">EL NAGGAR BY7EB YOYO</span>
+          <span class="franco-heart">❤️</span>
+        </div>
+        <a class="scroll-cue" href="#message" data-i18n="scrollCue"><span class="scroll-line"></span> SCROLL TO OPEN YOUR GIFT <span>↓</span></a>
+      </div>
+      <div class="corner-code code-left" data-i18n="cornerLeft">AXIAL // 01<br>LOVE_PROTOCOL: ACTIVE</div>
+      <div class="corner-code code-right" data-i18n="cornerRight">AYA.exe<br>RUNNING IN MY HEART</div>
+    </section>
+
+    <section class="section message-section" id="message">
+      <div class="section-head reveal"><p class="eyebrow" data-i18n="letterEyebrow">01 / A NOTE FROM ME</p><h2 data-i18n="letterHeading">A few words from<br><em>my heart to yours.</em></h2></div>
+      <article class="letter-card reveal">
+        <div class="letter-top"><span data-i18n="letterLabel">PERSONAL LETTER</span><span data-i18n="forAya">♡ FOR AYA</span></div>
+        <div class="letter-body">
+          <p class="letter-hi" data-i18n="letterHi">My dearest Aya,</p>
+          <p data-i18n="letterPara1">You're the kind of person who makes an ordinary day feel like something worth remembering. I love your smile, your kindness, the way you care, and all the little things that make you <em>you.</em></p>
+          <p data-i18n="letterPara2">You spend your days looking closely, finding answers in images that others might not understand. But here's one thing I hope you'll always see clearly: <strong>you are loved more than words can show.</strong></p>
+          <p data-i18n="letterPara3">On your birthday, I wish you peaceful days, beautiful surprises, dreams that come true, and a thousand reasons to smile. And if I get to be part of those smiles, I'll consider myself the luckiest person alive.</p>
+          <p class="arabic letter-ar" data-i18n="letterArabic" lang="ar" dir="rtl">يا آية، يا أجمل صدفة وأحنّ قلب… أتمنى سنتك الجديدة تكون شبه قلبك: جميلة، دافية، ومليانة حاجات تفرّحك. ربنا يحققلك كل اللي بتتمنيه، ويفضل الضحك منوّر وشك دايمًا. بحبك أكتر من أي كلام ممكن يوصف. ❤️</p>
+          <p class="signature" data-i18n="signature">Always, with all my heart <span>♡</span></p>
+        </div>
+        <div class="letter-stamp" data-i18n="letterStamp">MADE<br>WITH<br>LOVE</div>
+      </article>
+    </section>
+
+    <section class="section radiology-section" id="radiology">
+      <div class="section-head reveal"><p class="eyebrow" data-i18n="radiologyEyebrow">02 / A LITTLE MEDICAL MAGIC</p><h2 data-i18n="radiologyHeading">Doctor by profession.<br><em>Magic by nature.</em></h2><p class="section-copy" data-i18n="radiologyCopy">You read scans to find what matters. I don't need an MRI to know what matters most to me.</p></div>
+      <div class="scan-grid">
+        <div class="scan-card reveal">
+          <div class="scan-window brain"><div class="scan-ring"></div><div class="scan-brain">✧</div><span class="scan-cross">+</span><span class="scan-id">IMG_AYA_001</span></div>
+          <div class="scan-caption"><span data-i18n="scanMind">01 / THE MIND</span><p data-i18n="scanMindCopy">Brilliant in every dimension.</p></div>
+        </div>
+        <div class="scan-card scan-card-offset reveal">
+          <div class="scan-window heart-window"><div class="mini-heart">♡</div><div class="crosshair"></div><span class="scan-id">IMG_AYA_002</span></div>
+          <div class="scan-caption"><span data-i18n="scanHeart">02 / THE HEART</span><p data-i18n="scanHeartCopy">Diagnosis: dangerously lovable.</p></div>
+        </div>
+        <div class="scan-card reveal">
+          <div class="scan-window star-window"><div class="star-map">✦ <i>·</i> ✧ <i>·</i> ✦</div><div class="constellation"></div><span class="scan-id">IMG_AYA_003</span></div>
+          <div class="scan-caption"><span data-i18n="scanSoul">03 / THE SOUL</span><p data-i18n="scanSoulCopy">Rare. Radiant. One of a kind.</p></div>
+        </div>
+      </div>
+      <!-- Official Medical Love Report -->
+      <div class="medical-report-card reveal">
+        <div class="report-header">
+          <div class="report-logo">
+            <span class="report-pulse">🫀</span>
+            <div>
+              <h4 data-i18n="reportHospital">HOSPITAL OF UNCONDITIONAL LOVE</h4>
+              <p data-i18n="reportDept">Department of Cardiology & Radiology</p>
+            </div>
+          </div>
+          <div class="report-badge" data-i18n="reportStatus">CLINICALLY PROVEN</div>
+        </div>
+        <div class="report-divider"></div>
+        <div class="report-grid">
+          <div class="report-item"><span data-i18n="reportPatientLabel">PATIENT / DOCTOR:</span><strong data-i18n="reportPatient">Dr. Aya (The Queen of Hearts)</strong></div>
+          <div class="report-item"><span data-i18n="reportDateLabel">EXAM DATE:</span><strong data-i18n="reportDate">Your Special Birthday</strong></div>
+          <div class="report-item"><span data-i18n="reportPulseLabel">HEART RATE:</span><strong data-i18n="reportPulse">140 BPM (Whenever I look at you)</strong></div>
+          <div class="report-item"><span data-i18n="reportBloodTypeLabel">BLOOD TYPE:</span><strong data-i18n="reportBloodType">100% Pure Sweetness</strong></div>
+        </div>
+        <div class="report-findings">
+          <h5 data-i18n="reportFindingsTitle">RADIOLOGY FINDINGS & DIAGNOSIS:</h5>
+          <p data-i18n="reportFindings">
+            Scan reveals an extraordinarily beautiful heart, completely innocent of any flaws, and hopelessly loved. Continuous high levels of charm and radiant kindness detected.
+          </p>
+        </div>
+        <div class="report-rx">
+          <span class="rx-symbol">℞</span>
+          <div>
+            <strong data-i18n="reportRxTitle">PRESCRIBED TREATMENT:</strong>
+            <p data-i18n="reportRx">Daily doses of infinite smiles, warm coffee, peace of mind, and endless love from the person who made this site.</p>
+          </div>
+        </div>
+        <div class="report-stamp">
+          <span data-i18n="reportStampTop">OFFICIAL STAMP</span>
+          <strong data-i18n="reportStampMid">CERTIFIED LOVE</strong>
+          <small data-i18n="reportStampBot">DR. AYA FOREVER</small>
+        </div>
+      </div>
+
+      <p class="radiology-foot reveal"><span class="tiny-cross">✳</span> <span data-i18n="radiologyFoot">NOT A REAL MEDICAL SCAN — JUST A HEART THAT'S VERY SURE.</span></p>
+    </section>
+
+    <!-- Interactive Sky Constellation Map for Aya -->
+    <section class="section star-map-section" id="starMapSection">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="starMapEyebrow">COSMIC DESTINY · AYA'S SKY ✦</p>
+        <h2 data-i18n="starMapHeading">The Stars on the Day<br><em>you were born.</em></h2>
+        <p class="section-copy arabic" data-i18n="starMapCopy" lang="ar" dir="rtl">
+          في اليوم اللي اتولدتي فيه، اتجمعت أجمل نجوم السما عشان ترسم ملامح أطيب وأحن قلب. اضغطي على أي نجمة عشان تكتشفي سرها! ✨🌌
+        </p>
+      </div>
+
+      <div class="star-map-dome-card reveal">
+        <div class="dome-header">
+          <span class="dome-tag" data-i18n="domeTag">CELESTIAL MAP // AYA · 20.12</span>
+          <span class="dome-coords">LAT: ∞ · LONG: FOREVER ♡</span>
+        </div>
+
+        <div class="sky-canvas-container" id="skyCanvasContainer">
+          <svg class="constellation-svg" viewBox="0 0 700 420" id="constellationSvg">
+            <!-- Connecting Constellation Lines -->
+            <path class="constellation-line" d="M 120,260 L 230,130 L 350,90 L 470,140 L 580,260 L 350,330 Z M 230,130 L 350,210 L 470,140 M 350,90 L 350,210 L 350,330"/>
+
+            <!-- Major Clickable Stars -->
+            <!-- Star 1: Kindness -->
+            <g class="interactive-star" data-star="1" transform="translate(120, 260)" tabindex="0" role="button">
+              <circle class="star-halo" r="22"/>
+              <circle class="star-core" r="8"/>
+              <text class="star-name" y="28">نجمة الحنية 🌸</text>
+            </g>
+
+            <!-- Star 2: Smile -->
+            <g class="interactive-star" data-star="2" transform="translate(230, 130)" tabindex="0" role="button">
+              <circle class="star-halo" r="22"/>
+              <circle class="star-core" r="8"/>
+              <text class="star-name" y="-18">نجمة الضحكة ✨</text>
+            </g>
+
+            <!-- Star 3: Medicine & Genius -->
+            <g class="interactive-star" data-star="3" transform="translate(350, 90)" tabindex="0" role="button">
+              <circle class="star-halo" r="26"/>
+              <circle class="star-core" r="10"/>
+              <text class="star-name" y="-20">نجمة الشطارة والطب 🩺</text>
+            </g>
+
+            <!-- Star 4: Strength -->
+            <g class="interactive-star" data-star="4" transform="translate(470, 140)" tabindex="0" role="button">
+              <circle class="star-halo" r="22"/>
+              <circle class="star-core" r="8"/>
+              <text class="star-name" y="-18">نجمة الصبر والقوة 💪</text>
+            </g>
+
+            <!-- Star 5: Pure Beauty -->
+            <g class="interactive-star" data-star="5" transform="translate(580, 260)" tabindex="0" role="button">
+              <circle class="star-halo" r="22"/>
+              <circle class="star-core" r="8"/>
+              <text class="star-name" y="28">نجمة الجمال والرقة 👑</text>
+            </g>
+
+            <!-- Star 6: Heart / Center -->
+            <g class="interactive-star active" data-star="6" transform="translate(350, 210)" tabindex="0" role="button">
+              <circle class="star-halo pulse" r="30"/>
+              <circle class="star-core center-star" r="11"/>
+              <text class="star-name" y="32">نجمة قلبي ❤️</text>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Star Description Card -->
+        <div class="star-revelation-card" id="starRevelationCard">
+          <div class="star-revelation-badge" id="starBadge">🌟 AYA'S HEARTSHINE STAR</div>
+          <h3 class="star-revelation-title" id="starTitle">نجمة قلبي ❤️</h3>
+          <p class="arabic star-revelation-desc" id="starDesc" lang="ar" dir="rtl">
+            النجمة اللي بتنور طريقي وبتخليني كل يوم أقول: الحمد لله إنك في حياتي يا آية. وجودك بيخلق أمان ودفء ملوش مثيل.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reasons-section" id="reasons">
+      <div class="section-head reveal"><p class="eyebrow" data-i18n="reasonsEyebrow">03 / THE THINGS I LOVE</p><h2 data-i18n="reasonsHeading">If I had to choose<br><em>a thousand times…</em></h2><p class="section-copy" data-i18n="reasonsCopy">I'd still choose you. Here's a tiny start to the list.</p></div>
+      <div class="reason-list">
+        <button class="reason reveal" data-reason="01"><span class="reason-num">01</span><span class="reason-text" data-i18n="reason1">The way your smile changes the whole room.</span><span class="reason-plus">+</span></button>
+        <button class="reason reveal" data-reason="02"><span class="reason-num">02</span><span class="reason-text" data-i18n="reason2">Your strength, even on the days you feel tired.</span><span class="reason-plus">+</span></button>
+        <button class="reason reveal" data-reason="03"><span class="reason-num">03</span><span class="reason-text" data-i18n="reason3">Your beautiful heart and the care you give people.</span><span class="reason-plus">+</span></button>
+        <button class="reason reveal" data-reason="04"><span class="reason-num">04</span><span class="reason-text" data-i18n="reason4">All the little things you probably don't notice about yourself.</span><span class="reason-plus">+</span></button>
+        <button class="reason reveal" data-reason="05"><span class="reason-num">05</span><span class="reason-text" data-i18n="reason5">Simply because you're Aya. And that's everything.</span><span class="reason-plus">+</span></button>
+      </div>
+      <p class="reason-hint" data-i18n="reasonHint">TAP EACH LINE TO REVEAL A LITTLE MORE ✦</p>
+    </section>
+
+  <section class="section reasons">
+    <div class="section-head reveal">
+      <p class="eyebrow" data-i18n="reasonsIntro" lang="ar" dir="rtl">لو نسيتي في يوم...</p>
+      <h2 class="reasons-title" data-i18n="reasonsTitle" lang="ar" dir="rtl">إليك بعض الأسباب التي تجعلني <span>أحبك</span></h2>
+    </div>
+
+    <div class="cards">
+      <div class="card reveal">
+        <div class="icon">✨</div>
+        <h3 data-i18n="card1Title">Your Beautiful Soul</h3>
+        <p data-i18n="card1Copy">You make ordinary moments feel like the most beautiful memories.</p>
+      </div>
+
+      <div class="card reveal">
+        <div class="icon">🩺</div>
+        <h3 data-i18n="card2Title">Your Kind Heart</h3>
+        <p data-i18n="card2Copy">You chose a profession that helps people, and that says so much about you.</p>
+      </div>
+
+      <div class="card reveal">
+        <div class="icon">💗</div>
+        <h3 data-i18n="card3Title">The Way You Make Me Feel</h3>
+        <p data-i18n="card3Copy">Somehow, just talking to you makes even my hardest days better.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="letter">
+    <div class="letter-box">
+      <p class="eyebrow" data-i18n="secondLetterEyebrow">A LETTER FOR YOU</p>
+      <h2 data-i18n="secondLetterTitle">My Dearest Aya,</h2>
+
+      <p data-i18n="secondLetter1">
+        If I could give you one thing in life, I would give you the ability
+        to see yourself through my eyes. Only then would you understand
+        how incredibly special you are to me.
+      </p>
+
+      <p data-i18n="secondLetter2">
+        I hope this new year of your life brings you success in your career,
+        peace in your heart, endless reasons to smile, and all the happiness
+        you deserve.
+      </p>
+
+      <p data-i18n="secondLetter3">
+        Keep being the amazing doctor, beautiful soul, and wonderful girl
+        that you are. I will always be proud of you and the dreams you're
+        working so hard to achieve.
+      </p>
+
+      <p class="signature" data-i18n="secondSignature">
+        Forever cheering for you,<br>
+        <span>Your Favorite Person ❤️</span>
+      </p>
+    </div>
+  </section>
+
+  <p class="scan-caption discovery-line reveal" data-i18n="discoveryLine" lang="ar" dir="rtl">
+    ستظلين أنتِ اكتشافي المفضل يا آية. ❤️
+  </p>
+    <!-- Open When... Letters Section -->
+    <section class="section open-when-section" id="openWhen">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="openWhenEyebrow">SPECIAL CAPSULES · JUST FOR YOU</p>
+        <h2 data-i18n="openWhenHeading">Open whenever<br><em>you need a little warmth.</em></h2>
+        <p class="section-copy" data-i18n="openWhenCopy">Little reminders waiting for the right moment. Click any envelope whenever you need it.</p>
+      </div>
+
+      <div class="capsules-grid">
+        <!-- Capsule 1 -->
+        <article class="capsule-card reveal" data-capsule="1">
+          <div class="capsule-envelope" tabindex="0" role="button" aria-expanded="false">
+            <div class="capsule-seal">🩺</div>
+            <div class="capsule-tag" data-i18n="capsuleTag1">AFTER A LONG SHIFT</div>
+            <h3 data-i18n="capsuleTitle1">افتحيها بعد شيفت طويل في المستشفى</h3>
+            <p class="capsule-preview" data-i18n="capsulePreview">اضغطي لفتح الرسالة ✉️</p>
+          </div>
+          <div class="capsule-letter" hidden>
+            <button class="capsule-close" type="button" aria-label="Close">✕</button>
+            <div class="capsule-badge" data-i18n="capsuleBadge1">🩺 For Dr. Aya</div>
+            <h4 data-i18n="capsuleHeading1">لكل تعب بيصنع فرق…</h4>
+            <p data-i18n="capsuleBody1">
+              عارف إن الشغل في المستشفى والتركيز في الحالات والأشعة بياخد كل طاقتك وتركيزك، بس عاوز أفكرك دايمًا إن تعبك ده مش بيضيع، وإنك بتعملي أعظم حاجة في الدنيا وبتكوني سبب في راحة وأمل ناس كتير. فخور بيكي وبقوتك لأبعد حد ممكن تتخيليه. ارتاحي دلوقتي، اشربي حاجة دافية، وافتكري إن قلبي دايمًا بيدعيلك ومستني ضحكتك تنور اليوم. ☕🤍
+            </p>
+          </div>
+        </article>
+
+        <!-- Capsule 2 -->
+        <article class="capsule-card reveal" data-capsule="2">
+          <div class="capsule-envelope" tabindex="0" role="button" aria-expanded="false">
+            <div class="capsule-seal">☕</div>
+            <div class="capsule-tag" data-i18n="capsuleTag2">WHEN YOU NEED A SMILE</div>
+            <h3 data-i18n="capsuleTitle2">افتحيها لما تكوني متضايقة ومحتاجة تبتسمي</h3>
+            <p class="capsule-preview" data-i18n="capsulePreview">اضغطي لفتح الرسالة ✉️</p>
+          </div>
+          <div class="capsule-letter" hidden>
+            <button class="capsule-close" type="button" aria-label="Close">✕</button>
+            <div class="capsule-badge" data-i18n="capsuleBadge2">☕ Just a reminder</div>
+            <h4 data-i18n="capsuleHeading2">الضحكة دي غالية أوي!</h4>
+            <p data-i18n="capsuleBody2">
+              لو في أي حاجة ضايقتك النهاردة، افتكري بس إن ضحكتك دي بالنسبة لي جنّة كاملة. مفيش أي حاجة في الدنيا تستاهل تاخد من هدوء روحك ولا رقة قلبك. ارمي كل الزعل ورا ضهرك، وافتكري إن في حد هنا بيحبك ومستعد يعمل أي حاجة في الدنيا عشان بس يشوفك بتضحكي ومبسوطة. اضحكي يلا، الدنيا بتنور لما تضحكي! 😊✨
+            </p>
+          </div>
+        </article>
+
+        <!-- Capsule 3 -->
+        <article class="capsule-card reveal" data-capsule="3">
+          <div class="capsule-envelope" tabindex="0" role="button" aria-expanded="false">
+            <div class="capsule-seal">💗</div>
+            <div class="capsule-tag" data-i18n="capsuleTag3">WHEN YOU MISS ME</div>
+            <h3 data-i18n="capsuleTitle3">افتحيها لما تحسي بالاشتياق أو الوحدة</h3>
+            <p class="capsule-preview" data-i18n="capsulePreview">اضغطي لفتح الرسالة ✉️</p>
+          </div>
+          <div class="capsule-letter" hidden>
+            <button class="capsule-close" type="button" aria-label="Close">✕</button>
+            <div class="capsule-badge" data-i18n="capsuleBadge3">💗 In my heart</div>
+            <h4 data-i18n="capsuleHeading3">إنتِ مش لوحدك أبداً…</h4>
+            <p data-i18n="capsuleBody3">
+              حتى وإحنا بعاد أو اليوم واخدنا، إنتِ مابتغبيش عن بالي ولا ثانية واحدة. إنتِ في كل فكرة حلوة بتخطر على بالي، وفي كل دعوة من قلبي ليكي. متفكريش أبدًا إنك لوحدك في أي وقت... إنتِ ساكنة في قلبي ومحمية بكل حبي، ومفيش مسافة تقدر تقلل من وجودك جوايا. بحبك أوي. 💕
+            </p>
+          </div>
+        </article>
+
+        <!-- Capsule 4 -->
+        <article class="capsule-card reveal" data-capsule="4">
+          <div class="capsule-envelope" tabindex="0" role="button" aria-expanded="false">
+            <div class="capsule-seal">🌟</div>
+            <div class="capsule-tag" data-i18n="capsuleTag4">A PROUD MOMENT</div>
+            <h3 data-i18n="capsuleTitle4">افتحيها في يوم تكوني فخورة فيه بنجاحك</h3>
+            <p class="capsule-preview" data-i18n="capsulePreview">اضغطي لفتح الرسالة ✉️</p>
+          </div>
+          <div class="capsule-letter" hidden>
+            <button class="capsule-close" type="button" aria-label="Close">✕</button>
+            <div class="capsule-badge" data-i18n="capsuleBadge4">🌟 Big Congratulations</div>
+            <h4 data-i18n="capsuleHeading4">كنت عارف إنك هتقدري!</h4>
+            <p data-i18n="capsuleBody4">
+              ألف مبروك يا شطورة! مكنش عندي شك لحظة واحدة في شطارتك وقدرتك على النجاح. إصرارك وطموحك بيبهروني كل يوم، واليوم ده خطوة صغيرة في طريق أحلامك الكبيرة اللي هتوصلي لها كلها بإذن الله. أنا أكتر شخص فرحان بيكي وفخور بإنجازك، ودايمًا واقف في ضهرك أسقفلك بحب لا ينتهي. 🏆🎉
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Magic Love Wish Jar for Aya -->
+    <section class="section wish-jar-section" id="wishJarSection">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="jarEyebrow">DAILY LOVE MESSAGE ✦</p>
+        <h2 data-i18n="jarHeading">The Magic Wish Jar,<br><em>a note for every mood.</em></h2>
+        <p class="section-copy arabic" data-i18n="jarCopy" lang="ar" dir="rtl">
+          برطمان مليان رسائل وأمنيات حب مخبأة لقلبك.. كل ما تضغطي عليه هيطلعلك ورقة حب جديدة مخصوصة ليكي! 🫙✨
+        </p>
+      </div>
+
+      <div class="wish-jar-stage-card reveal">
+        <div class="jar-counter-pill">
+          <span class="jar-sparkle-dot"></span>
+          <span data-i18n="jarCounter">365 رسالة حب مستنياكي في أي وقت ♡</span>
+        </div>
+
+        <div class="jar-display-wrapper">
+          <!-- The Glowing Glass Jar -->
+          <div class="glass-jar-container" id="glassJar" role="button" tabindex="0" title="اضغطي لسحب رسالة حب">
+            <div class="jar-lid">
+              <span class="lid-ribbon">♡</span>
+            </div>
+            <div class="jar-neck"></div>
+            <div class="jar-body">
+              <div class="jar-glow-core"></div>
+              <!-- Floating Origami Notes Inside Jar -->
+              <div class="jar-paper-slips">
+                <span class="paper-slip slip-1"></span>
+                <span class="paper-slip slip-2"></span>
+                <span class="paper-slip slip-3"></span>
+                <span class="paper-slip slip-4"></span>
+                <span class="paper-slip slip-5"></span>
+                <span class="paper-slip slip-6"></span>
+              </div>
+              <div class="jar-label">
+                <span>AYA'S LOVE JAR</span>
+                <small>100% PURE LOVE</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pull Message Button -->
+          <div class="jar-actions">
+            <button class="jar-pull-btn" id="jarPullBtn" type="button">
+              <span>🫙</span> <span data-i18n="jarPullBtn">اسحبي رسالة لقلبك اليوم ✦</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- The Unfolded Letter Display Card -->
+        <div class="jar-unfolded-card" id="jarUnfoldedCard">
+          <div class="jar-note-stamp">FROM MY HEART ♡</div>
+          <div class="jar-note-tag" id="jarNoteTag">✨ رسالة لقلب آية</div>
+          <p class="arabic jar-note-text" id="jarNoteText" lang="ar" dir="rtl">
+            "صباحك ومساكي سكر يا دكتورة قلبي.. حبيت أفكرك إن ضحكتك دي أمانة متغيبيهاش عن وشك، وإن وجودك هو أجمل صدفة في عمري كله." ❤️
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE: THE SECRET LOVE VAULT (#secretVaultSection) -->
+    <section class="section vault-section" id="secretVaultSection">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="vaultEyebrow">TOP SECRET · FOR YOUR EYES ONLY ✦</p>
+        <h2 data-i18n="vaultHeading">The Secret Love Vault,<br><em>locked with your special code.</em></h2>
+        <p class="section-copy arabic" data-i18n="vaultCopy" lang="ar" dir="rtl">
+          خزنة أمان سرية مقفلة برقم سرّي.. دخّلي تاريخ ميلادك (20122006) عشان تشوفي الرسالة اللي مفيش حد غيرك يقدر يقرأها! 🔐✨
+        </p>
+      </div>
+
+      <div class="vault-container reveal" id="vaultContainer">
+        <div class="vault-safe">
+          <!-- Circular Heavy Safe Door -->
+          <div class="vault-door" id="vaultDoor">
+            <div class="vault-outer-rim"></div>
+            <div class="vault-wheel" id="vaultWheel">
+              <div class="vault-spoke sp-1"></div>
+              <div class="vault-spoke sp-2"></div>
+              <div class="vault-spoke sp-3"></div>
+              <div class="vault-center-hub">
+                <span id="vaultStatusIcon">🔒</span>
+              </div>
+            </div>
+            <div class="vault-led-strip">
+              <span class="vault-led" id="vLed1"></span>
+              <span class="vault-led" id="vLed2"></span>
+              <span class="vault-led" id="vLed3"></span>
+              <span class="vault-led" id="vLed4"></span>
+              <span class="vault-led" id="vLed5"></span>
+              <span class="vault-led" id="vLed6"></span>
+              <span class="vault-led" id="vLed7"></span>
+              <span class="vault-led" id="vLed8"></span>
+            </div>
+          </div>
+
+          <!-- Keypad Panel -->
+          <div class="vault-keypad-panel">
+            <div class="vault-display">
+              <span class="vault-display-label">ENTER CODE // 20-12-2006</span>
+              <div class="vault-display-digits" id="vaultDigits">--/--/----</div>
+              <div class="vault-hint-text" data-i18n="vaultHint">💡 تلميح: شهر 12 يوم 20 (20/12/2006)</div>
+            </div>
+
+            <div class="vault-keys-grid">
+              <button type="button" class="v-key" data-digit="1">1</button>
+              <button type="button" class="v-key" data-digit="2">2</button>
+              <button type="button" class="v-key" data-digit="3">3</button>
+              <button type="button" class="v-key" data-digit="4">4</button>
+              <button type="button" class="v-key" data-digit="5">5</button>
+              <button type="button" class="v-key" data-digit="6">6</button>
+              <button type="button" class="v-key" data-digit="7">7</button>
+              <button type="button" class="v-key" data-digit="8">8</button>
+              <button type="button" class="v-key" data-digit="9">9</button>
+              <button type="button" class="v-key v-clear" id="vaultClear" data-i18n="vaultClear">مسح</button>
+              <button type="button" class="v-key" data-digit="0">0</button>
+              <button type="button" class="v-key v-unlock-quick" id="vaultQuickUnlock" title="فتح سريع">🔑</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Secret Content (Reveals upon correct code) -->
+        <div class="vault-unlocked-content" id="vaultUnlockedContent" hidden>
+          <div class="vault-glow-rays"></div>
+          <div class="vault-secret-letter">
+            <div class="vault-letter-seal">SECRET PROMISE ✦</div>
+            <h3 data-i18n="vaultLetterTitle">عهدي وسري ليكي، يا أجمل آية في حياتي ❤️</h3>
+            <p class="arabic" data-i18n="vaultLetterBody" lang="ar" dir="rtl">
+              "لو العالم كله وقف قصادي، أنا هفضل واقف جنبك ومعاكي. سري الحقيقي إن كل تعب بيهون لما بفتكر إنك في حياتي، وإن ضحكتك دي هي العوض والراحة اللي بتمناها من الدنيا. بوعدك أفضل دايمًا الشخص اللي تلاقيه جنبك قبل ما تطلبيه، والأمان اللي ترتاحي فيه من كل ضغوط الدنيا. بحبك فوق ما تتخيلي يا دكتورة قلبي." 💍✨
+            </p>
+            <div class="vault-letter-meta">
+              <span>OFFICIALLY SEALED WITH LOVE</span>
+              <span>FOR AYA ONLY · FOREVER</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Love Journey Counter Section -->
+    <section class="section counter-section" id="loveCounter">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="counterEyebrow">OUR STORY IN TIME ✦</p>
+        <h2 data-i18n="counterHeading">Every Second With You<br><em>is a blessing.</em></h2>
+        <p class="section-copy arabic" data-i18n="counterCopy" lang="ar" dir="rtl">
+          كل ثانية ودقيقة ويوم بتمر وإنتِ في حياتي، بتأكد إنك أجمل اختيار وأعظم هدية من ربنا. ❤️
+        </p>
+      </div>
+
+      <div class="counter-card-wrapper reveal">
+        <div class="counter-header">
+          <div class="counter-status-badge">
+            <span class="live-dot"></span>
+            <span data-i18n="counterStatus">LIVE · COUNTING FOREVER</span>
+          </div>
+          <span class="counter-heart-icon">💖</span>
+        </div>
+
+        <div class="counter-grid">
+          <div class="counter-box">
+            <div class="counter-value" id="countDays">0</div>
+            <div class="counter-unit" data-i18n="counterDays">DAYS · يوم</div>
+          </div>
+          <div class="counter-sep">:</div>
+          <div class="counter-box">
+            <div class="counter-value" id="countHours">00</div>
+            <div class="counter-unit" data-i18n="counterHours">HOURS · ساعة</div>
+          </div>
+          <div class="counter-sep">:</div>
+          <div class="counter-box">
+            <div class="counter-value" id="countMinutes">00</div>
+            <div class="counter-unit" data-i18n="counterMinutes">MINUTES · دقيقة</div>
+          </div>
+          <div class="counter-sep">:</div>
+          <div class="counter-box counter-seconds-box">
+            <div class="counter-value" id="countSeconds">00</div>
+            <div class="counter-unit" data-i18n="counterSeconds">SECONDS · ثانية</div>
+          </div>
+        </div>
+
+        <div class="counter-footnote">
+          <p class="arabic" data-i18n="counterFootnote" lang="ar" dir="rtl">
+            وكل ثانية بتعدي… حبي ليكي بيكبر أكتر من اللي قبلها. ✨
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE: OUR LOVE TIMELINE (#loveTimelineSection) -->
+    <section class="section timeline-section" id="loveTimelineSection">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="timelineEyebrow">OUR SPECIAL JOURNEY · MILESTONES ⏳</p>
+        <h2 data-i18n="timelineHeading">Chapters of Us,<br><em>written in the stars.</em></h2>
+        <p class="section-copy arabic" data-i18n="timelineCopy" lang="ar" dir="rtl">
+          من أول نظرة وصدفة غيرت كل حاجة، لغاية اليوم وكل لحظة جاية.. دي أهم وأغلى محطات في رحلتنا سوا. اضغطي على أي محطة لاكتشاف تفاصيلها! ✨💖
+        </p>
+      </div>
+
+      <!-- Filter Controls -->
+      <div class="timeline-filter-pills reveal" id="timelineFilters">
+        <button type="button" class="t-filter-pill active" data-filter="all" data-i18n="timelineFilterAll">✦ جميع المحطات / All</button>
+        <button type="button" class="t-filter-pill" data-filter="love" data-i18n="timelineFilterLove">💖 لحظات الحب</button>
+        <button type="button" class="t-filter-pill" data-filter="doctor" data-i18n="timelineFilterDoctor">🩺 فخري بدكتورتي</button>
+        <button type="button" class="t-filter-pill" data-filter="birthday" data-i18n="timelineFilterBirthday">🎂 عيد الميلاد</button>
+      </div>
+
+      <!-- Timeline Track & Nodes -->
+      <div class="timeline-container reveal" id="timelineContainer">
+        <div class="timeline-spine">
+          <div class="timeline-spine-glow"></div>
+        </div>
+
+        <div class="timeline-nodes-list">
+          <!-- Milestone 1 -->
+          <article class="timeline-item timeline-item-left" data-category="love" data-milestone="1">
+            <div class="timeline-dot">
+              <span class="timeline-dot-icon">🌸</span>
+              <div class="timeline-dot-ring"></div>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <span class="timeline-chapter-badge" data-i18n="m1Badge">CHAPTER 01 · THE FIRST SPARK</span>
+                <span class="timeline-date-tag" data-i18n="m1Date">البداية الأولى · The Beginning</span>
+              </div>
+              <h3 class="timeline-card-title" data-i18n="m1Title">اليوم اللي الصدفة جمعتنا فيه 🌸</h3>
+              <p class="arabic timeline-card-story" data-i18n="m1Story" lang="ar" dir="rtl">
+                نظرة واحدة وضحكة بريئة كانت كفيلة تلفت قلبي من أول ثانية.. مكنتش أعرف وقتها إن البنت الرقيقة دي هتبقى دنيتي كلها وأغلى شخص في حياتي وسبب كل فرحة أعيشها.
+              </p>
+              <div class="timeline-card-footer">
+                <span class="timeline-stamp">FIRST SIGHT ♡</span>
+                <button type="button" class="timeline-heart-btn" aria-label="Love this memory">♡ <span>حبيتها</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Milestone 2 -->
+          <article class="timeline-item timeline-item-right" data-category="love" data-milestone="2">
+            <div class="timeline-dot">
+              <span class="timeline-dot-icon">☕</span>
+              <div class="timeline-dot-ring"></div>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <span class="timeline-chapter-badge" data-i18n="m2Badge">CHAPTER 02 · REALIZING IT'S YOU</span>
+                <span class="timeline-date-tag" data-i18n="m2Date">لحظة الأمان · When I Knew</span>
+              </div>
+              <h3 class="timeline-card-title" data-i18n="m2Title">لما اتأكدت إنك الشخص الصح 💖</h3>
+              <p class="arabic timeline-card-story" data-i18n="m2Story" lang="ar" dir="rtl">
+                مع كل كلام ومعاملة وطيبة قلب شفتها منك، كنت بتأكد كل يوم إن ربنا رزقني بأحن إنسانة على وجه الأرض. كلامك كان بيهوّن أي تعب ووجودك كان بيملاني راحة بال وسلام ملوش مثيل.
+              </p>
+              <div class="timeline-card-footer">
+                <span class="timeline-stamp">SAFE HAVEN ♡</span>
+                <button type="button" class="timeline-heart-btn" aria-label="Love this memory">♡ <span>حبيتها</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Milestone 3 -->
+          <article class="timeline-item timeline-item-left" data-category="doctor" data-milestone="3">
+            <div class="timeline-dot">
+              <span class="timeline-dot-icon">🩺</span>
+              <div class="timeline-dot-ring"></div>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <span class="timeline-chapter-badge" data-i18n="m3Badge">CHAPTER 03 · YOUR BRILLIANCE</span>
+                <span class="timeline-date-tag" data-i18n="m3Date">أشطر دكتورة · My Doctor</span>
+              </div>
+              <h3 class="timeline-card-title" data-i18n="m3Title">دكتورة قلبي اللي شطارتها بتبهرني 🩺✨</h3>
+              <p class="arabic timeline-card-story" data-i18n="m3Story" lang="ar" dir="rtl">
+                كل امتحان، كل شيفت، وكل لحظة تعبتي وسهرتي فيها عشان تنجحي وتساعدي الناس.. كنت بقف مبهور بيكي وبطاقتك. فخور إني بشوفك بتكبري وبتحققي أحلامك ودايمًا بكون أول واحد يسقفلك من كل قلبه.
+              </p>
+              <div class="timeline-card-footer">
+                <span class="timeline-stamp">DR. AYA #1 🏆</span>
+                <button type="button" class="timeline-heart-btn" aria-label="Love this memory">♡ <span>حبيتها</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Milestone 4 -->
+          <article class="timeline-item timeline-item-right" data-category="love" data-milestone="4">
+            <div class="timeline-dot">
+              <span class="timeline-dot-icon">💍</span>
+              <div class="timeline-dot-ring"></div>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <span class="timeline-chapter-badge" data-i18n="m4Badge">CHAPTER 04 · ENDLESS PROMISE</span>
+                <span class="timeline-date-tag" data-i18n="m4Date">عهد القلوب · The Promise</span>
+              </div>
+              <h3 class="timeline-card-title" data-i18n="m4Title">وعد إني هفضل في ضهرك دايمًا 💍❤️</h3>
+              <p class="arabic timeline-card-story" data-i18n="m4Story" lang="ar" dir="rtl">
+                وعدتك وهفضل وافي بوعدي.. أكون السند اللي ترتاحي فيه، والكتف اللي تتسندي عليه في وقت تعبك، والشخص اللي يحارب عشان يشوف ابتسامتك منورة وشك طول العمر ويفضل يحبك أكتر كل يوم.
+              </p>
+              <div class="timeline-card-footer">
+                <span class="timeline-stamp">FOREVER WITH YOU 💍</span>
+                <button type="button" class="timeline-heart-btn" aria-label="Love this memory">♡ <span>حبيتها</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Milestone 5 -->
+          <article class="timeline-item timeline-item-left highlight-birthday" data-category="birthday" data-milestone="5">
+            <div class="timeline-dot">
+              <span class="timeline-dot-icon">🎂</span>
+              <div class="timeline-dot-ring"></div>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <span class="timeline-chapter-badge" data-i18n="m5Badge">CHAPTER 05 · TODAY & FOREVER</span>
+                <span class="timeline-date-tag" data-i18n="m5Date">عيد ميلادك · Your Special Day</span>
+              </div>
+              <h3 class="timeline-card-title" data-i18n="m5Title">اليوم اللي نوّر الدنيا بوجودك 🎂👑</h3>
+              <p class="arabic timeline-card-story" data-i18n="m5Story" lang="ar" dir="rtl">
+                أسعد يوم في السنة كلها.. اليوم اللي اتولدت فيه أجمل وأحن بنت في الدنيا. الموقع ده وكل كلمة وكل مفاجأة فيه جزء صغير أوي من اللي في قلبي ليكي. كل سنة وإنتِ دنيتي وحبيبتي وأغلى نعم ربنا عليا!
+              </p>
+              <div class="timeline-card-footer">
+                <span class="timeline-stamp">QUEEN AYA 👑</span>
+                <button type="button" class="timeline-heart-btn" aria-label="Love this memory">♡ <span>حبيتها</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Add Memory Action -->
+        <div class="timeline-add-box">
+          <p class="arabic timeline-add-prompt" data-i18n="timelineAddPrompt" lang="ar" dir="rtl">
+            ورحلتنا مع بعض لسه في أولها.. وكل يوم جاي هو صفحة جديدة هنكتبها سوا بكل الحب! ✨
+          </p>
+          <button type="button" class="timeline-add-btn" id="timelineAddMemoryBtn">
+            <span>✨</span> <span data-i18n="timelineAddBtn">احتفلي بكل ذكرى وانثري القلوب 💖</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Love in 20 Languages Section (Inspired by Python Heart Animation) -->
+    <section class="section languages-section" id="loveLanguages">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="langEyebrow">ONE FEELING · 20 LANGUAGES ✦</p>
+        <h2 data-i18n="langHeading">Love in<br><em>20 Languages.</em></h2>
+        <p class="section-copy arabic" data-i18n="langCopy" lang="ar" dir="rtl">
+          شعور واحد، بـ ٢٠ لغة من كل بلاد العالم… وكلهم بيقولوا إنك أجمل حاجة في قلبي يا آية. ❤️
+        </p>
+      </div>
+
+      <div class="heart-terminal-window reveal">
+        <div class="terminal-header">
+          <div class="terminal-dots" aria-hidden="true">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="terminal-title">
+            <span data-i18n="terminalTitle">Love in 20 Languages</span>
+            <span class="terminal-heart">❤️</span>
+          </div>
+          <div class="terminal-code-tag">main.py ✦</div>
+        </div>
+
+        <div class="heart-stage" id="heartStage">
+          <div class="heart-glow-aura" aria-hidden="true"></div>
+          
+          <svg class="heart-contour-svg" viewBox="0 0 540 480" aria-hidden="true">
+            <defs>
+              <linearGradient id="heartContourGlow" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#d4839f" stop-opacity="0.8"/>
+                <stop offset="50%" stop-color="#b85275" stop-opacity="0.7"/>
+                <stop offset="100%" stop-color="#8f3656" stop-opacity="0.5"/>
+              </linearGradient>
+              <radialGradient id="heartFillPulse" cx="50%" cy="45%" r="55%">
+                <stop offset="0%" stop-color="#e2adc1" stop-opacity="0.28"/>
+                <stop offset="50%" stop-color="#d4839f" stop-opacity="0.1"/>
+                <stop offset="100%" stop-color="#fdf8fa" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <path class="heart-path-pulse" d="M270 425 C230 380 65 260 65 150 C65 60 145 35 210 85 C238 108 255 130 270 150 C285 130 302 108 330 85 C395 35 475 60 475 150 C475 260 310 380 270 425 Z" fill="url(#heartFillPulse)" stroke="url(#heartContourGlow)" stroke-width="2"/>
+          </svg>
+
+          <!-- 20 Languages cloud items rendered via script -->
+          <div class="languages-cloud" id="languagesCloud"></div>
+        </div>
+
+        <div class="terminal-footer">
+          <p class="terminal-msg" id="terminalFinalMsg">
+            <span class="msg-text" data-i18n="terminalFinalMsg">One feeling, 20 languages. ♥</span>
+            <span class="cursor-blink">_</span>
+          </p>
+          <div class="terminal-actions">
+            <button class="terminal-btn replay-btn" id="replayLanguagesBtn" type="button">
+              <span data-i18n="langReplayBtn">▶ أعد التشغيل / Replay</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gift For Her: Animated Flowers & Envelope Surprise (Inspired by Video) -->
+    <section class="section flowers-section" id="flowersGift">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="flowerEyebrow">GIFT FOR HER ✦</p>
+        <h2 data-i18n="flowerHeading">Flowers For You,<br><em>blooming with love.</em></h2>
+        <p class="section-copy arabic" data-i18n="flowerCopy" lang="ar" dir="rtl">
+          اضغطي على القلب لتتفتح باقة وردك البنفسجية الساحرة، وافتحي الجواب المخبأ فيها! 🌸✉️
+        </p>
+      </div>
+
+      <div class="flower-stage-card reveal">
+        <div class="flower-stage-header">
+          <div class="stage-dots">
+            <span class="stage-dot red"></span>
+            <span class="stage-dot yellow"></span>
+            <span class="stage-dot green"></span>
+          </div>
+          <span class="stage-header-title" data-i18n="flowerStageTitle">Gift For Her</span>
+          <span class="stage-badge">✦ AYA</span>
+        </div>
+
+        <!-- Interactive Night Sky Stage -->
+        <div class="flower-theatre" id="flowerTheatre">
+          <!-- Full Moon with Glow -->
+          <div class="flower-moon" aria-hidden="true">
+            <div class="moon-crater c1"></div>
+            <div class="moon-crater c2"></div>
+            <div class="moon-crater c3"></div>
+          </div>
+
+          <!-- Background Stars -->
+          <div class="flower-stars" id="flowerStars" aria-hidden="true"></div>
+
+          <!-- Glowing Header Title: Flowers For You -->
+          <div class="flowers-banner" id="flowersBanner" hidden>
+            <h3 class="flowers-title" data-i18n="flowersBannerTitle">Flowers For You</h3>
+          </div>
+
+          <!-- Initial Tap Heart -->
+          <div class="flower-tap-wrapper" id="flowerTapTrigger" role="button" tabindex="0" title="اضغطي لفتح الباقة">
+            <p class="tap-label" data-i18n="tapToOpen">TAP TO OPEN</p>
+            <div class="tap-heart-pulse">
+              <svg class="tap-heart-svg" viewBox="0 0 100 95" width="85" height="80">
+                <defs>
+                  <linearGradient id="tapHeartGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#f7d4e2"/>
+                    <stop offset="45%" stop-color="#d4839f"/>
+                    <stop offset="100%" stop-color="#b85275"/>
+                  </linearGradient>
+                  <filter id="purpleNeonGlow" x="-20%" y="-20%" width="140%" height="140%">
+                    <feGaussianBlur stdDeviation="5" result="glow"/>
+                    <feMerge>
+                      <feMergeNode in="glow"/>
+                      <feMergeNode in="SourceGraphic"/>
+                    </feMerge>
+                  </filter>
+                </defs>
+                <path d="M50 88 C25 65 5 45 5 25 C5 10 18 2 30 2 C40 2 46 8 50 14 C54 8 60 2 70 2 C82 2 95 10 95 25 C95 45 75 65 50 88 Z" fill="url(#tapHeartGrad)" filter="url(#purpleNeonGlow)"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Blooming Tulip Bouquet Container -->
+          <div class="bouquet-container" id="bouquetContainer" hidden>
+            <!-- Tulip Stems & Flowers -->
+            <div class="bouquet-flowers">
+              <div class="tulip t-1"><div class="tulip-stem"></div><div class="tulip-leaf left"></div><div class="tulip-head"><span class="petal-left"></span><span class="petal-mid"></span><span class="petal-right"></span></div></div>
+              <div class="tulip t-2"><div class="tulip-stem"></div><div class="tulip-leaf right"></div><div class="tulip-head"><span class="petal-left"></span><span class="petal-mid"></span><span class="petal-right"></span></div></div>
+              <div class="tulip t-3"><div class="tulip-stem"></div><div class="tulip-leaf left"></div><div class="tulip-head"><span class="petal-left"></span><span class="petal-mid"></span><span class="petal-right"></span></div></div>
+              <div class="tulip t-4"><div class="tulip-stem"></div><div class="tulip-leaf right"></div><div class="tulip-head"><span class="petal-left"></span><span class="petal-mid"></span><span class="petal-right"></span></div></div>
+              <div class="tulip t-5"><div class="tulip-stem"></div><div class="tulip-leaf left"></div><div class="tulip-head"><span class="petal-left"></span><span class="petal-mid"></span><span class="petal-right"></span></div></div>
+              <div class="tulip t-6"><div class="tulip-stem"></div><div class="tulip-leaf right"></div><div class="tulip-head"><span class="petal-left"></span><span class="petal-mid"></span><span class="petal-right"></span></div></div>
+              <div class="tulip t-7"><div class="tulip-stem"></div><div class="tulip-leaf left"></div><div class="tulip-head"><span class="petal-left"></span><span class="petal-mid"></span><span class="petal-right"></span></div></div>
+              <div class="tulip t-8"><div class="tulip-stem"></div><div class="tulip-leaf right"></div><div class="tulip-head"><span class="petal-left"></span><span class="petal-mid"></span><span class="petal-right"></span></div></div>
+              <div class="tulip t-9"><div class="tulip-stem"></div><div class="tulip-leaf left"></div><div class="tulip-head"><span class="petal-left"></span><span class="petal-mid"></span><span class="petal-right"></span></div></div>
+            </div>
+
+            <!-- Origami Paper Wrapper -->
+            <div class="bouquet-wrapper">
+              <div class="wrapper-fold fold-back"></div>
+              <div class="wrapper-fold fold-left"></div>
+              <div class="wrapper-fold fold-right"></div>
+              <div class="wrapper-pleats"><span></span><span></span><span></span><span></span></div>
+              <div class="wrapper-tie">
+                <span class="tie-knot"></span>
+                <span class="tie-ribbon ribbon-l"></span>
+                <span class="tie-ribbon ribbon-r"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cute Pink Envelope & Secret Card -->
+          <div class="flower-envelope-box" id="flowerEnvelopeBox" hidden>
+            <div class="flower-envelope" id="flowerEnvelope" role="button" tabindex="0" title="اضغطي لفتح الرسالة ✉️">
+              <div class="envelope-back"></div>
+              <div class="envelope-card-preview"></div>
+              <div class="envelope-pocket"></div>
+              <div class="envelope-flap" id="envelopeFlap"></div>
+              <div class="envelope-seal">💖</div>
+              <span class="envelope-hint" data-i18n="envelopeHint">TAP LETTER</span>
+            </div>
+
+            <!-- Sliding Postcard Card (Cute Bear Hug Art Style) -->
+            <div class="flower-postcard" id="flowerPostcard" hidden>
+              <button class="postcard-close" id="closePostcardBtn" type="button" aria-label="Close">✕</button>
+              <div class="postcard-inner">
+                <div class="postcard-head">
+                  <span class="postcard-to" data-i18n="postcardTo">Dear Aya,</span>
+                  <span class="postcard-stamp">❤️ AYA</span>
+                </div>
+                <p class="postcard-quote" data-i18n="postcardQuote">
+                  Today is not just a special day for the rest of the world, but for me it's the most unique day of the year...
+                </p>
+
+                <!-- Cute Kissing Bears Illustration -->
+                <div class="postcard-bears-art" aria-hidden="true">
+                  <svg viewBox="0 0 160 115" class="bears-svg animated-kiss" width="145" height="100">
+                    <!-- Floating Kiss Hearts -->
+                    <g class="kiss-hearts-group">
+                      <path class="kiss-heart k-h1" d="M 80,18 C 76,12 68,14 68,20 C 68,26 80,32 80,32 C 80,32 92,26 92,20 C 92,14 84,12 80,18 Z" fill="#ff3366"/>
+                      <path class="kiss-heart k-h2" d="M 88,14 C 85,9 79,11 79,16 C 79,21 88,26 88,26 C 88,26 97,21 97,16 C 97,11 91,9 88,14 Z" fill="#ff6699"/>
+                      <path class="kiss-heart k-h3" d="M 74,10 C 72,6 67,7 67,11 C 67,15 74,19 74,19 C 74,19 81,15 81,11 C 81,7 76,6 74,10 Z" fill="#ff80b3"/>
+                    </g>
+
+                    <!-- Brown Bear (Left) -->
+                    <g class="bear-brown-group">
+                      <ellipse cx="60" cy="74" rx="25" ry="23" fill="#c49774"/>
+                      <circle cx="42" cy="50" r="8" fill="#a87954"/>
+                      <circle cx="42" cy="50" r="4.5" fill="#fce4d6"/>
+                      <circle cx="67" cy="48" r="8" fill="#a87954"/>
+                      <circle cx="67" cy="48" r="4.5" fill="#fce4d6"/>
+                      <circle cx="55" cy="61" r="18" fill="#c49774"/>
+                      <ellipse cx="58" cy="65" rx="7.5" ry="5.5" fill="#fce4d6"/>
+                      <ellipse cx="59" cy="63" rx="2.5" ry="1.8" fill="#4a2e18"/>
+                      <path class="brown-kiss-mouth" d="M 64,66 Q 67,65 65,67" stroke="#4a2e18" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+                      <path d="M 47,58 Q 50,55 53,58" stroke="#4a2e18" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+                      <path d="M 57,57 Q 60,54 63,57" stroke="#4a2e18" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+                      <ellipse class="bear-blush b-blush-brown" cx="48" cy="64" rx="3.5" ry="2" fill="#ff708a"/>
+                      <ellipse class="brown-arm" cx="74" cy="70" rx="13" ry="6.5" fill="#a87954" transform="rotate(-12 74 70)"/>
+                    </g>
+
+                    <!-- White Bear (Right) -->
+                    <g class="bear-white-group">
+                      <ellipse cx="98" cy="74" rx="25" ry="23" fill="#ffffff"/>
+                      <circle cx="91" cy="48" r="8" fill="#ffffff"/>
+                      <circle cx="91" cy="48" r="4.5" fill="#ffccd5"/>
+                      <circle cx="116" cy="50" r="8" fill="#ffffff"/>
+                      <circle cx="116" cy="50" r="4.5" fill="#ffccd5"/>
+                      <circle cx="103" cy="61" r="18" fill="#ffffff"/>
+                      <ellipse cx="101" cy="65" rx="7.5" ry="5.5" fill="#fff0f5"/>
+                      <ellipse cx="100" cy="63" rx="2.5" ry="1.8" fill="#4a2e18"/>
+                      <path d="M 99,66 Q 102,68 104,66" stroke="#4a2e18" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+                      <path d="M 94,58 Q 97,55 100,58" stroke="#4a2e18" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+                      <path d="M 104,58 Q 107,55 110,58" stroke="#4a2e18" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+                      <ellipse class="bear-blush b-blush-white" cx="110" cy="63" rx="4" ry="2.2" fill="#ff6b8b"/>
+                      <ellipse class="white-arm" cx="84" cy="72" rx="13" ry="6" fill="#f0f0f0" transform="rotate(14 84 72)"/>
+                    </g>
+
+                    <!-- Little Kiss Sparkle -->
+                    <g class="kiss-sparkle">
+                      <path d="M 80,63 L 82,60 L 80,57 L 78,60 Z" fill="#ffd043"/>
+                      <circle cx="80" cy="60" r="1" fill="#fff"/>
+                    </g>
+                  </svg>
+                </div>
+
+                <p class="postcard-footer" data-i18n="postcardFooter">
+                  I love you just the way you are. Happy Birthday! ❤️
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="flower-actions">
+          <button class="flower-reset-btn" id="flowerResetBtn" type="button" hidden>
+            <span data-i18n="flowerResetBtn">↺ تفتيح الباقة مرة تانية</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Scratch-off Love Coupons Section -->
+    <section class="section scratch-section" id="scratchCoupons">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="scratchEyebrow">EXCLUSIVE FOR AYA ✦</p>
+        <h2 data-i18n="scratchHeading">Love Coupons,<br><em>scratch to reveal.</em></h2>
+        <p class="section-copy arabic" data-i18n="scratchCopy" lang="ar" dir="rtl">
+          امسحي بالماوس أو بإيدك على الكوبونات عشان تكتشفي مفاجآتك وهدايا الحب الخاصة بيكي! 🎟️✨
+        </p>
+      </div>
+
+      <div class="coupons-grid reveal">
+        <!-- Coupon 1 -->
+        <article class="coupon-card" data-coupon-id="1">
+          <div class="coupon-inner">
+            <div class="coupon-badge" data-i18n="coupon1Tag">ROMANTIC DATE 🕯️</div>
+            <div class="coupon-icon">🍽️</div>
+            <h3 class="coupon-title" data-i18n="coupon1Title">عشاء رومانسي على ضوء الشموع</h3>
+            <p class="coupon-desc" data-i18n="coupon1Desc">صالح للاستخدام في أي وقت ومكان تختاريه، عشاء خاص ومميز لعيونك الحلوة.</p>
+            <div class="coupon-status" data-i18n="couponClaimed">✓ تم التفعيل بحب! 💖</div>
+          </div>
+          <canvas class="scratch-canvas" width="300" height="230" aria-label="Scratch card 1"></canvas>
+          <div class="scratch-hint" data-i18n="scratchHint">امسحي هنا ✦ Scratch Me</div>
+        </article>
+
+        <!-- Coupon 2 -->
+        <article class="coupon-card" data-coupon-id="2">
+          <div class="coupon-inner">
+            <div class="coupon-badge" data-i18n="coupon2Tag">HOSPITAL SHIFT 🩺</div>
+            <div class="coupon-icon">☕</div>
+            <h3 class="coupon-title" data-i18n="coupon2Title">قهوة وشوكولاتة لنبطشية المستشفى</h3>
+            <p class="coupon-desc" data-i18n="coupon2Desc">توصيل مخصوص لأحلى دكتورة في أي نبطشية صعبة تهوّن عليكي التعب وترسم ضحكتك.</p>
+            <div class="coupon-status" data-i18n="couponClaimed">✓ تم التفعيل بحب! 💖</div>
+          </div>
+          <canvas class="scratch-canvas" width="300" height="230" aria-label="Scratch card 2"></canvas>
+          <div class="scratch-hint" data-i18n="scratchHint">امسحي هنا ✦ Scratch Me</div>
+        </article>
+
+        <!-- Coupon 3 -->
+        <article class="coupon-card" data-coupon-id="3">
+          <div class="coupon-inner">
+            <div class="coupon-badge" data-i18n="coupon3Tag">VIP QUEEN 👑</div>
+            <div class="coupon-icon">✨</div>
+            <h3 class="coupon-title" data-i18n="coupon3Title">يوم كامل إنتِ الملكة فيه</h3>
+            <p class="coupon-desc" data-i18n="coupon3Desc">طلباتك أوامر طوال ٢٤ ساعة بدون أي اعتراض، وكل اللي تشاوري عليه يتنفذ فوراً!</p>
+            <div class="coupon-status" data-i18n="couponClaimed">✓ تم التفعيل بحب! 💖</div>
+          </div>
+          <canvas class="scratch-canvas" width="300" height="230" aria-label="Scratch card 3"></canvas>
+          <div class="scratch-hint" data-i18n="scratchHint">امسحي هنا ✦ Scratch Me</div>
+        </article>
+
+        <!-- Coupon 4 -->
+        <article class="coupon-card" data-coupon-id="4">
+          <div class="coupon-inner">
+            <div class="coupon-badge" data-i18n="coupon4Tag">ROAD TRIP 🚗</div>
+            <div class="coupon-icon">🌊</div>
+            <h3 class="coupon-title" data-i18n="coupon4Title">فسحة ومغامرة مفاجئة على البحر</h3>
+            <p class="coupon-desc" data-i18n="coupon4Desc">خروجة لأجمل مكان تحبيه على البحر وقت الغروب مع أغانينا المفضلة وراحة بال تامة.</p>
+            <div class="coupon-status" data-i18n="couponClaimed">✓ تم التفعيل بحب! 💖</div>
+          </div>
+          <canvas class="scratch-canvas" width="300" height="230" aria-label="Scratch card 4"></canvas>
+          <div class="scratch-hint" data-i18n="scratchHint">امسحي هنا ✦ Scratch Me</div>
+        </article>
+      </div>
+
+      <div class="coupon-actions reveal">
+        <button class="coupon-reset-btn" id="couponResetBtn" type="button">
+          <span data-i18n="couponResetBtn">↺ إعادة تغطية الكوبونات لمسحها مرة تانية</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Spin the Wheel of Love for Aya -->
+    <section class="section wheel-section" id="wheelSection">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="wheelEyebrow">SPIN & WIN A DATE ✦</p>
+        <h2 data-i18n="wheelHeading">The Wheel of Love,<br><em>spin for your surprise.</em></h2>
+        <p class="section-copy arabic" data-i18n="wheelCopy" lang="ar" dir="rtl">
+          لفّي عجلة الحظ وشوفي هديتك أو خروجتك المميزة النهاردة هتكون إيه! كل الخيارات معمولة بحب لعيونك. 🎡💖
+        </p>
+      </div>
+
+      <div class="wheel-stage-card reveal">
+        <div class="wheel-pointer-wrapper">
+          <div class="wheel-pointer">▼</div>
+        </div>
+
+        <div class="wheel-outer-ring">
+          <div class="wheel-disc" id="wheelDisc">
+            <canvas id="wheelCanvas" width="440" height="440"></canvas>
+            <div class="wheel-center-cap" id="wheelCenterCap">
+              <span>SPIN</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="wheel-actions">
+          <button class="wheel-spin-btn" id="wheelSpinBtn" type="button">
+            <span>🎡</span> <span data-i18n="wheelSpinBtn">لفّي عجلة المفاجآت ✦</span>
+          </button>
+        </div>
+
+        <!-- Result Box -->
+        <div class="wheel-result-card" id="wheelResultCard" hidden>
+          <div class="wheel-result-tag" data-i18n="wheelResultTag">🎉 مبروك يا دكتورة قلبي! كسبتي:</div>
+          <h3 class="wheel-result-title" id="wheelResultTitle">خروجة أيس كريم بالليل 🍦</h3>
+          <p class="arabic wheel-result-desc" id="wheelResultDesc" lang="ar" dir="rtl">
+            جاهز ومستني في أي وقت تحبيه لتنفيذ هديتك فوراً وبأجمل شكل! ❤️
+          </p>
+        </div>
+      </div>
+    </section>
+
+<section class="section love-gallery" id="memories">
+  <div class="section-head reveal">
+    <p class="eyebrow" data-i18n="galleryEyebrow">04 / MY FAVORITE PERSON</p>
+    <h2 data-i18n="galleryHeading">Every picture of you<br><em>feels like home.</em></h2>
+    <p class="section-copy arabic" data-i18n="galleryCopy" lang="ar" dir="rtl">
+      لو كان بإيدي أحتفظ بلحظة واحدة للأبد، هختار لحظة وأنا شايفك فيها بتضحكي. ❤️
+    </p>
+  </div>
+
+  <div class="memory-grid">
+    <article class="memory-card memory-main reveal">
+      <div class="memory-image" role="button" tabindex="0" title="اضغطي لتكبير الصورة">
+        <img src="imegs/couple-2.jpg"
+             alt="My beautiful Aya" data-i18n-alt="photoAlt1" loading="lazy" class="zoomable-image">
+        <span class="memory-heart">♡</span>
+      </div>
+      <div class="memory-caption">
+        <span data-i18n="photoLabel1">MY FAVORITE VIEW</span>
+        <h3 data-i18n="photoTitle1" lang="ar" dir="rtl">عيونك حكاية ❤️</h3>
+        <p data-i18n="photoCopy1" lang="ar" dir="rtl">في وسط كل حاجة حلوة، عيني دايمًا بتختارك إنتِ.</p>
+      </div>
+    </article>
+
+    <article class="memory-card reveal">
+      <div class="memory-image" role="button" tabindex="0" title="اضغطي لتكبير الصورة">
+        <img src="imegs/couple-1.jpg"
+             alt="A beautiful memory of Aya" data-i18n-alt="photoAlt2" loading="lazy" class="zoomable-image">
+        <span class="memory-heart">♡</span>
+      </div>
+      <div class="memory-caption">
+        <span data-i18n="photoLabel2">THE WAY YOU SMILE</span>
+        <h3 data-i18n="photoTitle2" lang="ar" dir="rtl">ضحكتك أماني</h3>
+        <p data-i18n="photoCopy2" lang="ar" dir="rtl">ضحكتك لوحدها قادرة تصلّح يوم كامل.</p>
+      </div>
+    </article>
+
+    <article class="memory-card reveal">
+      <div class="memory-image" role="button" tabindex="0" title="اضغطي لتكبير الصورة">
+        <img src="imegs/couple-3.jpg"
+             alt="Aya, someone very special" data-i18n-alt="photoAlt3" loading="lazy" class="zoomable-image">
+        <span class="memory-heart">♡</span>
+      </div>
+      <div class="memory-caption">
+        <span data-i18n="photoLabel3">ALWAYS YOU</span>
+        <h3 data-i18n="photoTitle3" lang="ar" dir="rtl">إنتِ اختياري</h3>
+        <p data-i18n="photoCopy3" lang="ar" dir="rtl">لو رجع بيا الزمن، هختارك تاني وكل مرة. 💗</p>
+      </div>
+    </article>
+  </div>
+
+  <p class="gallery-ending arabic reveal" data-i18n="galleryEnding" lang="ar" dir="rtl">
+    وكل صورة ليكي بتفكرني إني محظوظ إنك في حياتي. ♡
+  </p>
+</section>
+
+    <!-- FEATURE: THE MAGIC FUTURE CRYSTAL BALL (#crystalBallSection) -->
+    <section class="section crystal-section" id="crystalBallSection">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="crystalEyebrow">FUTURE VISIONS · OUR TOMORROW ✦</p>
+        <h2 data-i18n="crystalHeading">The Magic Crystal Ball,<br><em>glimpses of our future.</em></h2>
+        <p class="section-copy arabic" data-i18n="crystalCopy" lang="ar" dir="rtl">
+          بلورة سحرية بتشوف أحلى اللحظات والخطوات اللي مستنيانا سوا في بكرة.. المسِ البلورة واكتشفي رؤية جديدة! 🔮✨
+        </p>
+      </div>
+
+      <div class="crystal-stage reveal" id="crystalStage">
+        <!-- 3D Glass Crystal Orb -->
+        <div class="crystal-orb-wrapper" id="crystalOrb" role="button" tabindex="0" title="المسِ البلورة السحرية">
+          <div class="crystal-pedestal"></div>
+          <div class="crystal-orb">
+            <div class="crystal-inner-nebula"></div>
+            <div class="crystal-particles">
+              <span class="cp-1"></span>
+              <span class="cp-2"></span>
+              <span class="cp-3"></span>
+              <span class="cp-4"></span>
+              <span class="cp-5"></span>
+            </div>
+            <div class="crystal-highlight"></div>
+            <div class="crystal-core-icon">🔮</div>
+          </div>
+          <div class="crystal-aura"></div>
+        </div>
+
+        <div class="crystal-action-box">
+          <button class="crystal-tap-btn" id="crystalTapBtn" type="button">
+            <span>🔮</span> <span data-i18n="crystalTapBtn">المسِ البلورة واكتشفي بكرة ✨</span>
+          </button>
+        </div>
+
+        <!-- Fortune Vision Card -->
+        <div class="crystal-vision-card" id="crystalVisionCard">
+          <span class="vision-badge" id="visionBadge">VISION 01 // PROMISED FUTURE</span>
+          <h3 class="vision-title" id="visionTitle" data-i18n="visionTitle1">عيادتك الخاصة ونجاحك اللي هيكسر الدنيا 🩺✨</h3>
+          <p class="vision-text arabic" id="visionText" lang="ar" dir="rtl" data-i18n="visionDesc1">
+            شاشات الأشعة المنورة، يافطة العيادة باسم الدكتورة آية اللي فخور بيها كل ثانية، وأنا واقف أول المهنئين ومبسوط بنجاح أحلى دكتورة في الدنيا! ❤️
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vintage Photo Booth & Polaroid Strip Section -->
+    <section class="section polaroid-section" id="polaroidSection">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="polaroidEyebrow">VINTAGE PHOTOBOOTH ✦</p>
+        <h2 data-i18n="polaroidHeading">Aya's Memory Strip,<br><em>instant moments.</em></h2>
+        <p class="section-copy arabic" data-i18n="polaroidCopy" lang="ar" dir="rtl">
+          شريط صور كلاسيكي زي كاميرات البولارويد القديمة.. اضغطي على زر الفلاش وشوفي اللحظات بتنور إزاي! 📸✨
+        </p>
+      </div>
+
+      <div class="polaroid-strip-card reveal" id="polaroidCard">
+        <div class="photobooth-header">
+          <span class="booth-title">PHOTOBOOTH // FOR AYA</span>
+          <span class="booth-date">DEC 20 · NO FILTER NEEDED ♡</span>
+        </div>
+
+        <div class="polaroid-frames-row">
+          <!-- Frame 1 -->
+          <div class="polaroid-frame frame-1">
+            <div class="polaroid-tape"></div>
+            <div class="polaroid-img-box">
+              <img src="imegs/couple-2.jpg" alt="Aya in photobooth" loading="lazy">
+              <span class="frame-num">01</span>
+            </div>
+            <p class="polaroid-caption" data-i18n="polaroidCaption1">أحلى ملامح في الدنيا ♡</p>
+          </div>
+
+          <!-- Frame 2 -->
+          <div class="polaroid-frame frame-2">
+            <div class="polaroid-tape"></div>
+            <div class="polaroid-img-box">
+              <img src="imegs/couple-1.jpg" alt="Aya smile" loading="lazy">
+              <span class="frame-num">02</span>
+            </div>
+            <p class="polaroid-caption" data-i18n="polaroidCaption2">الضحكة اللي بتسرق قلبي ✨</p>
+          </div>
+
+          <!-- Frame 3 -->
+          <div class="polaroid-frame frame-3">
+            <div class="polaroid-tape"></div>
+            <div class="polaroid-img-box">
+              <img src="imegs/couple-3.jpg" alt="Aya special" loading="lazy">
+              <span class="frame-num">03</span>
+            </div>
+            <p class="polaroid-caption" data-i18n="polaroidCaption3">اختياري الأول والأخير 💗</p>
+          </div>
+
+          <!-- Frame 4 -->
+          <div class="polaroid-frame frame-4">
+            <div class="polaroid-tape"></div>
+            <div class="polaroid-img-box">
+              <img src="imegs/couple-1.jpg" alt="Aya smiling" loading="lazy">
+              <span class="frame-num">04</span>
+            </div>
+            <p class="polaroid-caption" data-i18n="polaroidCaption4">ضحكتك اللي بتنور الدنيا كلها 🌸</p>
+          </div>
+        </div>
+
+        <div class="polaroid-footer-action">
+          <button class="camera-flash-btn" id="cameraFlashBtn" type="button">
+            <span>📸</span> <span data-i18n="cameraFlashBtn">اضغطي لتشغيل فلاش الكاميرا! ⚡</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Retro Cassette & Radio Mixtape Player Section -->
+    <section class="section cassette-section" id="cassettePlayer">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="cassetteEyebrow">راديو وكاسيت الذكريات ✦</p>
+        <h2 data-i18n="cassetteHeading">راديو الذكريات لآية،<br><em>صوت وتسجيل خاص.</em></h2>
+        <p class="section-copy arabic" data-i18n="cassetteCopy" lang="ar" dir="rtl">
+          راديو كلاسيكي لتشغيل التسجيل الصوتي المخصص لقلبك وأحلى نغمات يا آية. 📻🎙️
+        </p>
+      </div>
+
+      <div class="cassette-deck-card reveal">
+        <!-- Radio Audio Element -->
+        <audio id="radioAudio" preload="auto">
+          <source src="WhatsApp Audio 2026-11-08 at 11.26.10 AM.mp4" type="audio/mp4">
+          <source src="WhatsApp Audio 2026-11-08 at 11.26.10 AM.mp4" type="audio/mpeg">
+        </audio>
+
+        <div class="cassette-deck-top">
+          <span class="cassette-brand" data-i18n="cassetteBrand">VINTAGE RADIO & STEREO DECK · HI-FI</span>
+          <span class="cassette-indicator" id="tapeIndicator">● READY</span>
+        </div>
+
+        <!-- Radio Track Selector -->
+        <div class="radio-track-selector">
+          <button class="track-pill active" id="trackVoiceBtn" type="button">
+            <span>🎙️</span> <span data-i18n="trackVoice">التسجيل الصوتي لآية (WhatsApp Audio)</span>
+          </button>
+          <button class="track-pill" id="trackMusicBtn" type="button">
+            <span>♫</span> <span data-i18n="trackMusic">موسيقى عيد الميلاد</span>
+          </button>
+        </div>
+
+        <!-- The Realistic Cassette Body -->
+        <div class="cassette-body" id="cassetteBody">
+          <div class="cassette-screws">
+            <span class="screw top-left"></span>
+            <span class="screw top-right"></span>
+            <span class="screw bottom-left"></span>
+            <span class="screw bottom-right"></span>
+          </div>
+
+          <div class="cassette-label">
+            <div class="tape-title-row">
+              <span class="tape-side" id="tapeCurrentSide">SIDE A</span>
+              <h3 class="tape-title" data-i18n="tapeTitle">FOR AYA · RADIO BROADCAST & VOICE NOTE 🎙️</h3>
+              <span class="tape-type">HQ-90</span>
+            </div>
+            
+            <div class="cassette-window">
+              <!-- Left Reel -->
+              <div class="tape-reel reel-left" id="tapeReelLeft">
+                <div class="reel-spokes">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+
+              <!-- Tape Window Bar & Counter -->
+              <div class="tape-bridge">
+                <div class="tape-film" id="tapeFilm"></div>
+                <div class="tape-counter" id="tapeCounter">00:00</div>
+              </div>
+
+              <!-- Right Reel -->
+              <div class="tape-reel reel-right" id="tapeReelRight">
+                <div class="reel-spokes">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tape-note" data-i18n="tapeNote">
+              Recorded with all my heart for Doctor Aya ❤️
+            </div>
+          </div>
+        </div>
+
+        <!-- Cassette Controls -->
+        <div class="cassette-controls">
+          <button class="tape-btn play-btn" id="tapePlayToggle" type="button" aria-label="Play or Pause Tape">
+            <span class="tape-play-icon" id="tapePlayIcon">▶</span>
+            <span data-i18n="tapePlayLabel" id="tapePlayText">تشغيل الراديو ♫</span>
+          </button>
+
+          <div class="tape-equalizer" id="tapeEqualizer">
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+            <span class="eq-bar"></span>
+          </div>
+
+          <button class="tape-side-toggle" id="tapeSideToggle" type="button">
+            <span data-i18n="tapeSideToggle">قلب الشريط لـ SIDE B ↻</span>
+          </button>
+        </div>
+
+        <!-- Side B Secret Voice Note Message -->
+        <div class="side-b-card" id="sideBCard" hidden>
+          <div class="side-b-header">
+            <span class="side-b-badge" data-i18n="sideBBadge">SIDE B · A SECRET VOICE NOTE 🎙️</span>
+          </div>
+          <p class="arabic side-b-text" data-i18n="sideBText" lang="ar" dir="rtl">
+            "لو في حاجة واحدة أتمناها كل يوم، فهي إني أشوفك مرتاحة ومبسوطة، ومفيش أي حاجة تضايقك أبداً. صوتك وضحكتك هما أعذب لحن سمعته في حياتي يا آية." ❤️
+          </p>
+          <button class="side-b-play-btn" id="sideBPlayBtn" type="button">
+            <span>▶</span> <span data-i18n="sideBPlayBtn">استمعي للتسجيل الصوتي الآن 🎙️</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE: INTERACTIVE MINI PIANO (#pianoSection) -->
+    <section class="section piano-section" id="pianoSection">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="pianoEyebrow">CRYSTAL MELODY · PLAY FOR HER 🎹</p>
+        <h2 data-i18n="pianoHeading">A Melody for Aya,<br><em>play from the heart.</em></h2>
+        <p class="section-copy arabic" data-i18n="pianoCopy" lang="ar" dir="rtl">
+          بيانو وردي كريستالي مخصص لدكتورة قلبي.. اعزفي عليه بنفسك أو اضغطي على زر العزف التلقائي واستمتعي بلحن عيد الميلاد الرقيق! 🎹✨
+        </p>
+      </div>
+
+      <div class="piano-stage-card reveal" id="pianoStageCard">
+        <!-- Top Control Bar -->
+        <div class="piano-top-bar">
+          <div class="piano-title-tag">
+            <span class="piano-brand">ROSE CRYSTAL · AYA GRAND</span>
+            <span class="piano-sound-indicator" id="pianoSoundIndicator">● READY</span>
+          </div>
+
+          <div class="piano-actions">
+            <button type="button" class="piano-control-btn auto-play-btn" id="pianoAutoPlayBtn">
+              <span>▶</span> <span data-i18n="pianoAutoPlay">عزف "Happy Birthday" تلقائياً 🎵</span>
+            </button>
+            <button type="button" class="piano-control-btn guide-btn" id="pianoGuideBtn">
+              <span>📖</span> <span data-i18n="pianoGuide">دليل النغمات / Notes</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Song Guidance / Lyric Display -->
+        <div class="piano-melody-banner" id="pianoMelodyBanner">
+          <div class="melody-notes-row" id="melodyNotesRow">
+            <span class="guide-note active">C4</span>
+            <span class="guide-note">C4</span>
+            <span class="guide-note">D4</span>
+            <span class="guide-note">C4</span>
+            <span class="guide-note">F4</span>
+            <span class="guide-note">E4</span>
+            <span class="guide-sep">|</span>
+            <span class="guide-note">C4</span>
+            <span class="guide-note">C4</span>
+            <span class="guide-note">D4</span>
+            <span class="guide-note">C4</span>
+            <span class="guide-note">G4</span>
+            <span class="guide-note">F4</span>
+          </div>
+          <p class="melody-lyric" id="melodyLyric" data-i18n="pianoLyricReady">اضغطي على المفاتيح أو جربي العزف التلقائي لآية 💖</p>
+        </div>
+
+        <!-- The Piano Keyboard Wrapper -->
+        <div class="piano-keyboard-wrapper">
+          <div class="piano-keyboard" id="pianoKeyboard">
+            <!-- White Key C4 -->
+            <button type="button" class="piano-key white-key" data-note="C4" data-key="A" aria-label="C4">
+              <span class="key-shortcut">A</span>
+              <span class="key-note-name">C4</span>
+            </button>
+
+            <!-- Black Key C#4 -->
+            <button type="button" class="piano-key black-key pos-cs4" data-note="Cs4" data-key="W" aria-label="C sharp 4">
+              <span class="key-shortcut">W</span>
+              <span class="key-note-name">C#</span>
+            </button>
+
+            <!-- White Key D4 -->
+            <button type="button" class="piano-key white-key" data-note="D4" data-key="S" aria-label="D4">
+              <span class="key-shortcut">S</span>
+              <span class="key-note-name">D4</span>
+            </button>
+
+            <!-- Black Key D#4 -->
+            <button type="button" class="piano-key black-key pos-ds4" data-note="Ds4" data-key="E" aria-label="D sharp 4">
+              <span class="key-shortcut">E</span>
+              <span class="key-note-name">D#</span>
+            </button>
+
+            <!-- White Key E4 -->
+            <button type="button" class="piano-key white-key" data-note="E4" data-key="D" aria-label="E4">
+              <span class="key-shortcut">D</span>
+              <span class="key-note-name">E4</span>
+            </button>
+
+            <!-- White Key F4 -->
+            <button type="button" class="piano-key white-key" data-note="F4" data-key="F" aria-label="F4">
+              <span class="key-shortcut">F</span>
+              <span class="key-note-name">F4</span>
+            </button>
+
+            <!-- Black Key F#4 -->
+            <button type="button" class="piano-key black-key pos-fs4" data-note="Fs4" data-key="T" aria-label="F sharp 4">
+              <span class="key-shortcut">T</span>
+              <span class="key-note-name">F#</span>
+            </button>
+
+            <!-- White Key G4 -->
+            <button type="button" class="piano-key white-key" data-note="G4" data-key="G" aria-label="G4">
+              <span class="key-shortcut">G</span>
+              <span class="key-note-name">G4</span>
+            </button>
+
+            <!-- Black Key G#4 -->
+            <button type="button" class="piano-key black-key pos-gs4" data-note="Gs4" data-key="Y" aria-label="G sharp 4">
+              <span class="key-shortcut">Y</span>
+              <span class="key-note-name">G#</span>
+            </button>
+
+            <!-- White Key A4 -->
+            <button type="button" class="piano-key white-key" data-note="A4" data-key="H" aria-label="A4">
+              <span class="key-shortcut">H</span>
+              <span class="key-note-name">A4</span>
+            </button>
+
+            <!-- Black Key A#4 -->
+            <button type="button" class="piano-key black-key pos-as4" data-note="As4" data-key="U" aria-label="A sharp 4">
+              <span class="key-shortcut">U</span>
+              <span class="key-note-name">A#</span>
+            </button>
+
+            <!-- White Key B4 -->
+            <button type="button" class="piano-key white-key" data-note="B4" data-key="J" aria-label="B4">
+              <span class="key-shortcut">J</span>
+              <span class="key-note-name">B4</span>
+            </button>
+
+            <!-- White Key C5 -->
+            <button type="button" class="piano-key white-key" data-note="C5" data-key="K" aria-label="C5">
+              <span class="key-shortcut">K</span>
+              <span class="key-note-name">C5</span>
+            </button>
+
+            <!-- Black Key C#5 -->
+            <button type="button" class="piano-key black-key pos-cs5" data-note="Cs5" data-key="O" aria-label="C sharp 5">
+              <span class="key-shortcut">O</span>
+              <span class="key-note-name">C#</span>
+            </button>
+
+            <!-- White Key D5 -->
+            <button type="button" class="piano-key white-key" data-note="D5" data-key="L" aria-label="D5">
+              <span class="key-shortcut">L</span>
+              <span class="key-note-name">D5</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Floating Particles Target Zone -->
+        <div class="piano-foot-notes">
+          <span class="foot-note-text" data-i18n="pianoFootHint">💡 يمكنك العزف باللمس أو باستخدام لوحة المفاتيح (A - L) ♡</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Aya Love Quiz & Certified Diploma Section -->
+    <section class="section quiz-section" id="loveQuiz">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="quizEyebrow">INTERACTIVE FUN ✦</p>
+        <h2 data-i18n="quizHeading">The Aya Love Quiz,<br><em>how well are you loved?</em></h2>
+        <p class="section-copy arabic" data-i18n="quizCopy" lang="ar" dir="rtl">
+          جاوبي على الـ ٣ أسئلة دي وشوفي الشهادة المعتمة اللي مجهزهالك في الآخر! 🏆💖
+        </p>
+      </div>
+
+      <div class="quiz-container-card reveal" id="quizCard">
+        <!-- Progress Bar -->
+        <div class="quiz-progress-bar">
+          <div class="quiz-progress-fill" id="quizProgressFill" style="width: 33%;"></div>
+        </div>
+        <div class="quiz-step-counter" id="quizStepCounter">السؤال 1 من 3</div>
+
+        <!-- Questions Container -->
+        <div class="quiz-content">
+          <!-- Question 1 -->
+          <div class="quiz-step active" id="quizStep1" data-step="1">
+            <h3 class="quiz-question" data-i18n="quizQ1">مين أجمل وأشطر دكتورة في المجرة كلها؟ 🩺✨</h3>
+            <div class="quiz-options">
+              <button class="quiz-option" type="button" data-q="1" data-opt="a">
+                <span class="opt-letter">A</span>
+                <span class="opt-text" data-i18n="quizQ1A">دكتورة آية بلا منازع ❤️</span>
+              </button>
+              <button class="quiz-option" type="button" data-q="1" data-opt="b">
+                <span class="opt-letter">B</span>
+                <span class="opt-text" data-i18n="quizQ1B">آية مفيش غيرها في الكون 💖</span>
+              </button>
+              <button class="quiz-option" type="button" data-q="1" data-opt="c">
+                <span class="opt-letter">C</span>
+                <span class="opt-text" data-i18n="quizQ1C">كل الخيارات السابقة صحيحة بنسبة مليون ٪! 🌟</span>
+              </button>
+            </div>
+            <div class="quiz-feedback" id="quizFeedback1" hidden></div>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="quiz-step" id="quizStep2" data-step="2" hidden>
+            <h3 class="quiz-question" data-i18n="quizQ2">أمنيتي الخاصة ليكي في عيد ميلادك إيه؟ 🎂🎁</h3>
+            <div class="quiz-options">
+              <button class="quiz-option" type="button" data-q="2" data-opt="a">
+                <span class="opt-letter">A</span>
+                <span class="opt-text" data-i18n="quizQ2A">ضحكتك متفارقش وشك أبدًا وتفضلي مبسوطة 😊</span>
+              </button>
+              <button class="quiz-option" type="button" data-q="2" data-opt="b">
+                <span class="opt-letter">B</span>
+                <span class="opt-text" data-i18n="quizQ2B">تحققي كل طموحاتك وتبقي أكبر دكتورة في مصر 👩‍⚕️</span>
+              </button>
+              <button class="quiz-option" type="button" data-q="2" data-opt="c">
+                <span class="opt-letter">C</span>
+                <span class="opt-text" data-i18n="quizQ2C">تفضلي منورة حياتي للأبد 💗</span>
+              </button>
+              <button class="quiz-option" type="button" data-q="2" data-opt="d">
+                <span class="opt-letter">D</span>
+                <span class="opt-text" data-i18n="quizQ2D">كل ده وأكتر مع حب لا ينتهي! 🏆</span>
+              </button>
+            </div>
+            <div class="quiz-feedback" id="quizFeedback2" hidden></div>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="quiz-step" id="quizStep3" data-step="3" hidden>
+            <h3 class="quiz-question" data-i18n="quizQ3">مقياس حبي ليكي قد إيه في الكون؟ 🌌❤️</h3>
+            <div class="quiz-options">
+              <button class="quiz-option" type="button" data-q="3" data-opt="a">
+                <span class="opt-letter">A</span>
+                <span class="opt-text" data-i18n="quizQ3A">أكتر من عدد نجوم السما مجتمعة ✨</span>
+              </button>
+              <button class="quiz-option" type="button" data-q="3" data-opt="b">
+                <span class="opt-letter">B</span>
+                <span class="opt-text" data-i18n="quizQ3B">أعمق من كل المحيطات والبحار 🌊</span>
+              </button>
+              <button class="quiz-option" type="button" data-q="3" data-opt="c">
+                <span class="opt-letter">C</span>
+                <span class="opt-text" data-i18n="quizQ3C">ملوش رقم ولا حدود ولا يقدر يتوصف بكلام! 💖</span>
+              </button>
+            </div>
+            <div class="quiz-feedback" id="quizFeedback3" hidden></div>
+          </div>
+
+          <!-- Final Certificate -->
+          <div class="quiz-step certificate-step" id="quizCertificate" hidden>
+            <div class="diploma-card">
+              <div class="diploma-border">
+                <div class="diploma-header">
+                  <span class="diploma-star">✦ ✦ ✦</span>
+                  <div class="diploma-tag" data-i18n="certTag">OFFICIAL CERTIFICATE OF LOVE</div>
+                  <h3 class="diploma-title" data-i18n="certTitle">شهادة حب وتقدير معتمدة لآية 🏆❤️</h3>
+                  <div class="diploma-subtitle" data-i18n="certSubtitle">مُنحت بقرار رسمي من أعماق القلب</div>
+                </div>
+
+                <div class="diploma-body">
+                  <p class="diploma-text arabic" data-i18n="certBody" lang="ar" dir="rtl">
+                    تشهد هذه الوثيقة بأن الدكتورة <strong>آية</strong> قد اجتازت اختبار القلب بنسبة امتياز مع مرتبة الشرف الأولى (١٠٠٪)، وتم اعتمادها رسمياً كأغلى وأجمل وأحن إنسانة في الكون إلى الأبد.
+                  </p>
+                </div>
+
+                <div class="diploma-footer">
+                  <div class="diploma-seal">
+                    <span class="seal-icon">👑</span>
+                    <span class="seal-text" data-i18n="certSeal">معتمد للأبد<br>AYA #1</span>
+                  </div>
+                  <div class="diploma-signature">
+                    <span class="sig-name" data-i18n="certSig">بكل الحب،<br>صاحب الموقع وعاشق ضحكتك ❤️</span>
+                    <span class="sig-date" id="certDate">Birthday Edition</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="cert-download-wrap">
+              <button class="cert-download-btn" id="certDownloadBtn" type="button">
+                <span>🏆</span> <span data-i18n="certDownloadBtn">احفظي الشهادة كصورة في تليفونك 💾</span>
+              </button>
+            </div>
+
+            <button class="quiz-replay-btn" id="quizReplayBtn" type="button">
+              <span data-i18n="quizReplayBtn">↺ إعادة الاختبار للمرح مرة تانية</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- Interactive Birthday Surprise Section (Cupid's Bow & Heart Shoot to Cake) -->
+<section class="section surprise-section" id="birthdaySurprise">
+  <div class="section-head reveal">
+    <p class="eyebrow" data-i18n="surpriseEyebrow">CUPID'S SPECIAL TRANSMISSION ✦</p>
+    <h2 data-i18n="surpriseHeading">A Special<br><em>Birthday Surprise.</em></h2>
+    <p class="section-copy arabic" data-i18n="surpriseCopy" lang="ar" dir="rtl">
+      أطلقي سهم الحب على القلب وشوفي مفاجأة عيد ميلادك الساحرة! 🏹💖
+    </p>
+  </div>
+
+  <div class="surprise-stage-card reveal">
+    <div class="stage-topline">
+      <span class="stage-title" data-i18n="surpriseStageTitle">Birthday Surprise</span>
+      <span class="stage-tag">✦ FOR AYA</span>
+    </div>
+
+    <!-- The Theater Stage -->
+    <div class="cupid-theatre" id="cupidTheatre">
+      <!-- Background Balloons Container -->
+      <div class="balloons-backdrop" id="balloonsBackdrop" aria-hidden="true">
+        <span class="balloon b-pink-1"></span>
+        <span class="balloon b-white-1"></span>
+        <span class="balloon b-gold-1"></span>
+        <span class="balloon b-pink-2"></span>
+        <span class="balloon b-white-2"></span>
+        <span class="balloon b-gold-2"></span>
+      </div>
+
+      <!-- Cupid's Bow on Left -->
+      <div class="cupid-bow-wrapper" id="cupidBow">
+        <svg class="bow-svg" viewBox="0 0 120 220" width="85" height="165">
+          <path class="bow-limb" d="M 35,15 C 95,75 95,145 35,205" fill="none" stroke="#e8a87c" stroke-width="6" stroke-linecap="round"/>
+          <path class="bow-handle" d="M 72,95 C 76,102 76,118 72,125" fill="none" stroke="#ba6838" stroke-width="8" stroke-linecap="round"/>
+          <path class="bow-string-path" id="bowString" d="M 35,15 L 35,205" fill="none" stroke="#b85275" stroke-width="2.5" stroke-opacity="0.85"/>
+        </svg>
+        <div class="cupid-arrow" id="cupidArrow">
+          <span class="arrow-tip">▶</span>
+          <span class="arrow-body"></span>
+          <span class="arrow-feathers">»</span>
+        </div>
+      </div>
+
+      <!-- Floating Target Heart in Center -->
+      <div class="target-heart-box" id="targetHeart">
+        <div class="heart-pulse-glow"></div>
+        <div class="target-heart-inner">
+          <span class="target-heart-icon">💖</span>
+          <span class="target-heart-label">Aya ♡</span>
+        </div>
+      </div>
+
+      <!-- Cake Structure (assembled upon hit) -->
+      <div class="surprise-cake" id="surpriseCake" hidden>
+        <!-- Candle & Flame -->
+        <div class="cake-candle-wrapper" id="cakeCandle">
+          <div class="candle-flame" id="surpriseFlame">
+            <div class="flame-glow"></div>
+            <div class="flame-core"></div>
+          </div>
+          <div class="candle-smoke" id="surpriseSmoke"></div>
+          <div class="candle-wick"></div>
+          <div class="candle-stick"></div>
+        </div>
+
+        <!-- Tier 3 (Top) -->
+        <div class="cake-tier-drop tier-top-drop" id="tierTop">
+          <div class="tier-frosting"><span></span><span></span><span></span><span></span></div>
+          <span class="tier-accent">🍓</span>
+        </div>
+        <!-- Tier 2 (Middle) -->
+        <div class="cake-tier-drop tier-mid-drop" id="tierMid">
+          <div class="tier-frosting"><span></span><span></span><span></span><span></span><span></span></div>
+          <span class="tier-accent">♡ ♡</span>
+        </div>
+        <!-- Tier 1 (Base) -->
+        <div class="cake-tier-drop tier-base-drop" id="tierBase">
+          <div class="tier-frosting"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <span class="tier-decorations">✦ ✦ ✦</span>
+        </div>
+        <div class="cake-pedestal"></div>
+      </div>
+
+      <!-- Golden Calligraphy Birthday Banner -->
+      <div class="golden-banner-wrapper" id="goldenBanner" hidden>
+        <h3 class="golden-cursive" data-i18n="goldHappy">Happy Birthday</h3>
+        <h4 class="golden-name" data-i18n="goldName">Aya ❤️</h4>
+      </div>
+    </div>
+
+    <!-- Actions / Interactive Buttons -->
+    <div class="surprise-actions">
+      <button class="surprise-shoot-btn" id="shootArrowBtn" type="button">
+        <span data-i18n="shootArrowBtn">🏹 أطلقي سهم الحب لمفاجأة عيد ميلادك!</span>
+      </button>
+
+      <button class="surprise-blow-btn" id="surpriseBlowBtn" type="button" hidden>
+        <span data-i18n="surpriseBlowBtn">🎂 تمني أمنية واطفي الشمعة ✦</span>
+      </button>
+
+      <button class="surprise-reset-btn" id="surpriseResetBtn" type="button" hidden>
+        <span data-i18n="surpriseResetBtn">↺ أطلقي السهم مرة تانية</span>
+      </button>
+    </div>
+
+    <!-- Heartfelt Wish Note (after blowing candle) -->
+    <div class="surprise-wish-card" id="surpriseWishCard" hidden>
+      <div class="wish-ribbon" data-i18n="wishRibbon">✨ AYA'S BIRTHDAY WISH SENT TO THE UNIVERSE ✨</div>
+      <h3 data-i18n="surpriseWishTitle">يا رب كل أمنياتك وأحلامك الحلوة تتحقق! ❤️</h3>
+      <p data-i18n="surpriseWishCopy">
+        عيد ميلاد سعيد يا دكتورة قلبي، ويا رب سنتك الجديدة تكون كلها نجاح وراحة بال وضحك منور وشك الجميل دايمًا.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Interactive Birthday Cake & Wish Section (Restored) -->
+<section class="section cake-section" id="birthdayCake">
+  <div class="section-head reveal">
+    <p class="eyebrow" data-i18n="cakeEyebrow">05 / MAKE A WISH ✦</p>
+    <h2 data-i18n="cakeHeading">Blow the candle,<br><em>make a wish.</em></h2>
+    <p class="section-copy" data-i18n="cakeCopy">Close your eyes, think of the happiest thing you desire, and blow out the candle on your cake.</p>
+  </div>
+
+  <div class="cake-stage-card reveal">
+    <div class="interactive-cake" id="interactiveCake" role="button" tabindex="0" title="اضغطي لإطفاء الشمعة">
+      <div class="cake-sparkles" aria-hidden="true">
+        <span>✦</span><span>✧</span><span>✦</span><span>✧</span>
+      </div>
+      <!-- Candle & Flame -->
+      <div class="candle-wrapper" id="candleWrapper">
+        <div class="candle-flame" id="candleFlame">
+          <div class="flame-glow"></div>
+          <div class="flame-core"></div>
+        </div>
+        <div class="candle-smoke" id="candleSmoke"></div>
+        <div class="candle-wick"></div>
+        <div class="candle-stick"></div>
+      </div>
+
+      <!-- Cake Tiers -->
+      <div class="cake-tier tier-top">
+        <div class="cake-frosting">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="tier-heart">♡</div>
+      </div>
+      <div class="cake-tier tier-bottom">
+        <div class="cake-frosting">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="cake-decorations">✦ ✦ ✦</div>
+      </div>
+      <div class="cake-plate"></div>
+      <div class="cake-stand"></div>
+    </div>
+
+    <div class="cake-actions">
+      <button class="cake-blow-btn" id="blowCandleBtn" type="button">
+        <span data-i18n="cakeBlowBtn">🎂 تمني أمنية واطفي الشمعة ✦</span>
+      </button>
+    </div>
+
+    <div class="wish-reveal-box" id="wishRevealBox" aria-hidden="true">
+      <div class="wish-badge" data-i18n="wishBadge">✨ AYA'S BIRTHDAY WISH SENT ✨</div>
+      <h3 data-i18n="wishTitle">يا رب كل أمنياتك الحلوة تتحقق! ❤️</h3>
+      <p data-i18n="wishCopy">
+        أمنيتك وصلت لنجوم السما! بتمنى ليكي سنة كلها سعادة، صحة، راحة بال، ونجاح ملوش حدود في شغلك وحياتك يا دكتورة قلبي. كل سنة وإنتِ أجمل حاجة في عمري.
+      </p>
+      <button class="cake-relight-btn" id="relightCandleBtn" type="button">
+        <span data-i18n="cakeRelightBtn">ولعي الشمعة تاني 🕯️</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+    <!-- FEATURE: OUR 2027 WISH LIST (#bucketListSection) -->
+    <section class="section bucket-section" id="bucketListSection">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="bucketEyebrow">OUR 2027 WISH LIST · TOGETHER ✦</p>
+        <h2 data-i18n="bucketHeading">Dreams waiting for us,<br><em>which ones come first?</em></h2>
+        <p class="section-copy arabic" data-i18n="bucketCopy" lang="ar" dir="rtl">
+          دي شوية خطط وأحلام حلوة نفسنا نعيشها سوا الفترة الجاية.. اضغطي على الحاجات اللي نفسك نبدأ بيها وبعتيلي اختيارك بضغطة! 🌸✨
+        </p>
+      </div>
+
+      <div class="bucket-stage-card reveal">
+        <div class="bucket-top-bar">
+          <span class="bucket-tag" data-i18n="bucketTag">BUCKET LIST // AYA &amp; ME</span>
+          <span class="bucket-count-badge" id="bucketCountBadge">0 / 6</span>
+        </div>
+
+        <div class="bucket-grid" id="bucketGrid">
+          <button type="button" class="bucket-card" data-wish-id="sea" aria-pressed="false">
+            <span class="bucket-check" aria-hidden="true">♡</span>
+            <span class="bucket-icon">🌊</span>
+            <h3 data-i18n="wishItem1Title">سهرة هادية ع البحر وقت الغروب</h3>
+            <p data-i18n="wishItem1Desc">مشوار رايق وصوت الموج وأغانينا المفضلة من غير أي استعجال.</p>
+          </button>
+
+          <button type="button" class="bucket-card" data-wish-id="clinic" aria-pressed="false">
+            <span class="bucket-check" aria-hidden="true">♡</span>
+            <span class="bucket-icon">🩺</span>
+            <h3 data-i18n="wishItem2Title">الاحتفال بنجاحك وعيادتك الخاصة</h3>
+            <p data-i18n="wishItem2Desc">أكون أول واحد يباركلك ويسقفلك وإنتِ بتحققي حلمك الكبير.</p>
+          </button>
+
+          <button type="button" class="bucket-card" data-wish-id="trip" aria-pressed="false">
+            <span class="bucket-check" aria-hidden="true">♡</span>
+            <span class="bucket-icon">✈️</span>
+            <h3 data-i18n="wishItem3Title">سفرية حلوة نغيّر فيها جو سوا</h3>
+            <p data-i18n="wishItem3Desc">يومين فصَلان عن الدنيا كلها ومليانين ضحك وذكريات جديدة.</p>
+          </button>
+
+          <button type="button" class="bucket-card" data-wish-id="coffee" aria-pressed="false">
+            <span class="bucket-check" aria-hidden="true">♡</span>
+            <span class="bucket-icon">☕</span>
+            <h3 data-i18n="wishItem4Title">قهوة الصبح وفطار رايق مع بعض</h3>
+            <p data-i18n="wishItem4Desc">نبدأ اليوم سوا بضحكتك اللي بتفتح نفسي على الدنيا كلها.</p>
+          </button>
+
+          <button type="button" class="bucket-card" data-wish-id="shoot" aria-pressed="false">
+            <span class="bucket-check" aria-hidden="true">♡</span>
+            <span class="bucket-icon">📸</span>
+            <h3 data-i18n="wishItem5Title">فوتوسيشن مخصوص لضحكتك الحلوة</h3>
+            <p data-i18n="wishItem5Desc">صور جديدة تفضل ذكرى حلوة نعلقها ونحتفظ بيها طول العمر.</p>
+          </button>
+
+          <button type="button" class="bucket-card" data-wish-id="dinner" aria-pressed="false">
+            <span class="bucket-check" aria-hidden="true">♡</span>
+            <span class="bucket-icon">🕯️</span>
+            <h3 data-i18n="wishItem6Title">عشا فخم على ذوقك ومزاجك</h3>
+            <p data-i18n="wishItem6Desc">تختاري المكان والأكلة وكل حاجة وأنا عليا التنفيذ فوراً.</p>
+          </button>
+        </div>
+
+        <div class="bucket-actions">
+          <a class="bucket-send-btn" id="bucketSendWhatsApp" href="#" target="_blank" rel="noopener noreferrer">
+            <span>💌</span> <span data-i18n="bucketSendBtn">ابعتيلي الأحلام اللي اخترتيها على الواتساب ✦</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aya's Official Birthday Keepsake Poster Section -->
+    <section class="section keepsake-section" id="keepsakeSection">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="keepsakeEyebrow">FOREVER MEMORY · KEEPSAKE ✦</p>
+        <h2 data-i18n="keepsakeHeading">A Keepsake Poster,<br><em>for you to hold forever.</em></h2>
+        <p class="section-copy arabic" data-i18n="keepsakeCopy" lang="ar" dir="rtl">
+          صممتلك بوستر وكارت تذكاري خاص ومرسوم بحب لعيد ميلادك.. تقدري تحفظيه كصورة عالية الدقة على تليفونك بنقرة واحدة! 📜💖
+        </p>
+      </div>
+
+      <div class="keepsake-card-wrapper reveal">
+        <!-- Visual Keepsake Poster Preview -->
+        <div class="keepsake-poster-preview" id="keepsakePosterPreview">
+          <div class="poster-inner-border">
+            <div class="poster-header-badge" data-i18n="posterBadge">SPECIAL BIRTHDAY EDITION // 2026</div>
+            <div class="poster-image-ring">
+              <img src="imegs/couple-2.jpg" alt="Aya Keepsake" id="keepsakeAvatar">
+              <span class="poster-crown">👑</span>
+            </div>
+            <h3 class="poster-name">Doctor Aya</h3>
+            <p class="poster-title-sub" data-i18n="posterSub">The Queen of Hearts · My Favorite Person</p>
+            <div class="poster-divider">✦ ♡ ✦</div>
+            <p class="arabic poster-quote" data-i18n="posterQuote" lang="ar" dir="rtl">
+              "في كل الصور… إنتِ أجمل صورة. وفي كل القلوب، قلبك أنقى وأحن قلب عرفته. كل سنة وإنتِ منورة حياتي."
+            </p>
+            <div class="poster-seal-row">
+              <div class="poster-mini-seal">
+                <span>CERTIFIED</span>
+                <small>100% LOVE</small>
+              </div>
+              <div class="poster-date-badge">DECEMBER 20</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Download Action Buttons -->
+        <div class="keepsake-actions">
+          <button class="download-poster-btn" id="downloadPosterBtn" type="button">
+            <span>💾</span> <span data-i18n="downloadPosterBtn">احفظي البوستر كصورة في تليفونك بنقرة واحدة ✦</span>
+          </button>
+          <button class="download-lockscreen-btn" id="downloadLockscreenBtn" type="button">
+            <span>📱</span> <span data-i18n="downloadLockscreenBtn">حمّلي خلفية لقفل الموبايل بمقاس شاشتك (9:16) ✨</span>
+          </button>
+          <p class="poster-hint" data-i18n="posterHint">يتم تحميل البوستر أو خلفية الموبايل كصورة PNG عالية الجودة فوراً ♡</p>
+        </div>
+      </div>
+    </section>
+
+<section class="final-section section" id="final">
+  <div class="final-glow"></div>
+  <div class="final-content reveal">
+    <p class="eyebrow" data-i18n="finalEyebrow">FINAL CHAPTER · ONE LAST THING ✦</p>
+    <div class="final-star">✦</div>
+    <h2 data-i18n="finalHeading">My favorite<br><em>part of the universe</em><br>is you.</h2>
+    <p class="final-copy" data-i18n="finalCopy">Whatever this new year of your life brings, I hope you remember how special you are — not just today, but every ordinary day after it.</p>
+    <p class="arabic final-ar" data-i18n="finalArabic" lang="ar" dir="rtl">عيد ميلاد سعيد يا آية. يا رب كل أيامك تبقى حلوة زيك، وكل سنة وأنا بشوفك مبسوطة وناجحة ومحققة كل أحلامك. ❤️</p>
+    <div class="franco-love-badge final-badge">
+      <span class="franco-sparkle">✦</span>
+      <span class="franco-text">EL NAGGAR BY7EB YOYO</span>
+      <span class="franco-heart">❤️</span>
+    </div>
+    <button class="gift-button" id="giftButton" data-i18n="giftButton"><span>OPEN YOUR FINAL SURPRISE</span><b>♡</b></button>
+    <p class="final-sign" data-i18n="finalSign">Made with love, just for Aya <span>♥</span></p>
+  </div>
+</section>
+
+    <!-- FEATURE: SEND REACTION DIRECTLY TO WHATSAPP (#reactionSection) -->
+    <section class="section reaction-section" id="reactionSection">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="reactionEyebrow">SHARE YOUR SMILE · CONNECT ✦</p>
+        <h2 data-i18n="reactionHeading">Send Your Reaction,<br><em>straight to my WhatsApp.</em></h2>
+        <p class="section-copy arabic" data-i18n="reactionCopy" lang="ar" dir="rtl">
+          شُفتي كل المفاجآت؟ فرحتك هي أكبر مكسب في الدنيا.. اختاري أو اكتبي ردك وكلمتك الحلوة وابعتيهالي على الواتساب بضغطة واحدة! 💌✨
+        </p>
+      </div>
+
+      <div class="reaction-card reveal" id="reactionCard">
+        <div class="reaction-top">
+          <span class="wa-icon">💬</span>
+          <span class="wa-title">DIRECT MESSAGE TO MY WHATSAPP</span>
+        </div>
+
+        <div class="reaction-pills">
+          <button type="button" class="reaction-pill active" data-msg="الموقع يجنن وفرحت أوييي وكل ثانية فيه لمست قلبي! بحبك أوييي ❤️✨">
+            😍 فرحت أوييي بالموقع
+          </button>
+          <button type="button" class="reaction-pill" data-msg="أحلى وأجمل مفاجأة اتعملتلي في حياتي كلها.. ربنا يخليك ليا وميحرمنيش منك أبدًا 🥺💖">
+            🥺 أحلى مفاجأة في حياتي
+          </button>
+          <button type="button" class="reaction-pill" data-msg="بحبك أكتر من أي حاجة في الدنيا، وكلامك ورسائلك بكّتني من كتر الحلاوة 😭💗">
+            😭 دموع الفرحة نزلت
+          </button>
+          <button type="button" class="reaction-pill" data-msg="يا حبيبي إنت أجمل نعمة في عمري، وكل سنة وإحنا سوا وفي ضهر بعض دايمًا ❤️💍">
+            💍 كل سنة وإحنا سوا
+          </button>
+        </div>
+
+        <div class="reaction-input-box">
+          <label for="reactionCustomText" class="reaction-label" data-i18n="reactionLabel">عدّلي الرسالة أو اكتبي اللي في قلبك لآية:</label>
+          <textarea id="reactionCustomText" class="reaction-textarea" rows="3" dir="rtl" placeholder="اكتبي رسالتك هنا...">الموقع يجنن وفرحت أوييي وكل ثانية فيه لمست قلبي! بحبك أوييي ❤️✨</textarea>
+        </div>
+
+        <div class="reaction-action">
+          <a id="reactionSendBtn" class="reaction-send-btn" href="#" target="_blank" rel="noopener noreferrer">
+            <span>💬</span> <span data-i18n="reactionSendBtn">ابعتيلي ردك على الواتساب الآن ✦</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><span data-i18n="footerEdition">AYA · BIRTHDAY EDITION</span><span data-i18n="footerMade">BUILT WITH CODE. SENT WITH LOVE. <b>✦</b></span></footer>
+
+  <div class="modal" id="giftModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card"><button class="modal-close" id="closeModal" aria-label="Close" data-i18n-aria="close">×</button><div class="modal-heart">♡</div><p class="eyebrow" data-i18n="modalEyebrow">A LITTLE SECRET FOR YOU</p><h2 id="modalTitle" data-i18n="modalTitle">Aya, you are<br><em>my once in a lifetime.</em></h2><p class="arabic" data-i18n="modalArabic" lang="ar" dir="rtl">مش محتاج مناسبة عشان أقولك إنك غالية عندي، بس النهارده فرصة زيادة أفكرك إن وجودك في حياتي نعمة. بحبك يا آية. ❤️</p><p class="modal-end" data-i18n="modalEnd">Happy Birthday, beautiful. ✦</p><button class="btn-close" data-close data-i18n="modalButton">KEEP THIS IN YOUR HEART ♡</button></div>
+  </div>
+
+  <audio id="backgroundMusic" loop preload="none">
+    <source src="music.mp3/music.mp3.mp3" type="audio/mpeg">
+  </audio>
+  <!-- Lightbox Modal for Photo Preview -->
+  <div class="lightbox-modal" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <div class="lightbox-backdrop" id="closeLightbox"></div>
+    <div class="lightbox-container">
+      <button class="lightbox-close" id="lightboxCloseBtn" aria-label="Close" type="button">×</button>
+      <img class="lightbox-img" id="lightboxImg" src="" alt="Aya">
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Floating Vinyl Music Player -->
+  <div class="floating-vinyl-player" id="vinylPlayer" role="button" tabindex="0" title="تشغيل / إيقاف الموسيقى">
+    <div class="vinyl-disc" id="vinylDisc">
+      <div class="vinyl-grooves"></div>
+      <div class="vinyl-center">♡</div>
+    </div>
+    <div class="vinyl-info">
+      <div class="vinyl-equalizer" id="vinylEq">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <span class="vinyl-title" data-i18n="vinylTitle">Music for Aya ♫</span>
+    </div>
+  </div>
+
+  <!-- Secret Surprises Checklist & Master Finale Modal -->
+  <div class="modal master-modal" id="secretMasterModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="masterModalTitle">
+    <div class="modal-backdrop" id="masterModalBackdrop"></div>
+    <div class="modal-card master-modal-card">
+      <button class="modal-close" id="closeMasterModal" aria-label="Close" type="button">×</button>
+      <div class="master-badge-ring" id="masterBadgeRing">🎁</div>
+      <p class="eyebrow" id="masterModalEyebrow">SURPRISE TRACKER · 0 / 7</p>
+      <h2 id="masterModalTitle">رحلة مفاجآتك<br><em>لحد دلوقتي ✦</em></h2>
+      <p class="master-subtitle" id="masterModalSubtitle">كل ركن بتجربيه بيفتح ذكرى جديدة.. كمّليهم كلهم عشان تفتحي المكافأة السرية!</p>
+      <ul class="master-checklist" id="masterChecklist"></ul>
+      <div class="master-secret-reward" id="masterSecretReward" hidden>
+        <div class="reward-crown">👑</div>
+        <h3 id="rewardHeading">فتحتي كل مفاجآت قلبي يا دكتورة آية! 💖</h3>
+        <p id="rewardBody" class="arabic" dir="rtl">لو وصلتي لهنا وفتحتي كل تفصيلة، فعاوزك تعرفي إن كل سطر وكود هنا اتعمل بحب حقيقي ليكي لوحدك… إنتِ مش بس صاحبة عيد الميلاد، إنتِ عيد كل يوم في عمري. ربنا يجمعنا دايماً على خير وفرحة. ❤️</p>
+      </div>
+      <button class="btn-close master-done-btn" id="masterDoneBtn" type="button">كمّلي استكشاف المفاجآت ♡</button>
+    </div>
+  </div>
+
+  <!-- Floating Quick-Jump Chapters & Surprise Tracker Dock -->
+  <div class="chapter-dock" id="chapterDock">
+    <div class="chapter-menu" id="chapterMenu" hidden role="menu" aria-label="Quick navigation">
+      <div class="chapter-menu-header">
+        <span id="chapterMenuTitle">محطات الرحلة ✦</span>
+        <button type="button" class="chapter-menu-close" id="chapterMenuClose" aria-label="Close">×</button>
+      </div>
+      <div class="chapter-links-grid" id="chapterLinksGrid"></div>
+    </div>
+    <div class="dock-pill-bar">
+      <button type="button" class="dock-btn dock-tracker-btn" id="surpriseTrackerBtn" aria-label="متابعة المفاجآت">
+        <span class="dock-icon">🎁</span>
+        <span class="dock-label" id="surpriseTrackerText">0/7</span>
+      </button>
+      <button type="button" class="dock-btn dock-chapters-btn" id="chaptersToggleBtn" aria-expanded="false" aria-controls="chapterMenu">
+        <span class="dock-icon">✦</span>
+        <span class="dock-label" id="chaptersBtnLabel">المحطات</span>
+      </button>
+      <button type="button" class="dock-btn dock-top-btn" id="backToTopBtn" aria-label="العودة للأعلى" title="العودة للأعلى">
+        <span>↑</span>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+
+</body>
+</html>
